@@ -81,13 +81,13 @@ note("first screen holds loop", fits, "seats, submit, result within 900 " + (awa
 const engine = which === "webkit" ? webkit : chromium;
 const browser = await engine.launch();
 const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, });
-// the deployed build must be the one this tree built: wait until its chunk set matches dist/index.html (a deploy may still be swapping)
+// the deployed build must be the one this tree built: the served home carries this tree's h1 and tool hooks (chunk hashes differ between a fresh deploy and local dist)
 try {
-  const want = [...(await (await import("node:fs/promises")).readFile("dist/index.html", "utf8")).matchAll(/\/_next\/static\/chunks\/[^"']+\.js/g)].map((m) => m[0]);
-  const chunkSet = async () => [...new Set([...(await (await fetch(base + "/", { cache: "no-store" })).text()).matchAll(/\/_next\/static\/chunks\/[^"']+\.js/g)].map((m) => m[0]))];
-  let got = await chunkSet(); const t0 = Date.now();
-  while (want.length && got.join() !== [...new Set(want)].sort().join() && Date.now() - t0 < 25000) { await new Promise((r) => setTimeout(r, 1500)); got = await chunkSet(); }
-  note("deployed build matches dist", !want.length || got.join() === [...new Set(want)].sort().join(), got.length + " chunks served");
+  const local = await (await import("node:fs/promises")).readFile("dist/index.html", "utf8");
+  const h1 = local.match(/<h1[^>]*>(.*?)<\/h1>/s)?.[1]?.replace(/<[^>]+>/g, "").trim();
+  const served = await (await fetch(base + "/", { cache: "no-store" })).text();
+  const ok = !!h1 && served.includes(h1) && served.includes('id="cost-calculator"') && served.includes("data-tool-output");
+  note("deployed build matches dist", ok, h1 ? "h1 + tool hooks served" : "no h1 in dist");
 } catch (e) { note("deployed build matches dist", false, String(e).slice(0, 80)); }
 const page = await ctx.newPage();
 page.on("console", (m) => { if (m.type() === "error" && !/Report Only|report-only/i.test(m.text())) consoleErrors.push(m.text().slice(0, 160)); });

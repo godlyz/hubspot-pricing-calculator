@@ -194,7 +194,6 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
   .hpc-cols, .hpc-contact-grid { grid-template-columns: 1fr; }
   .hpc-aside { position: static; }
 }
-@media (max-width: 380px) { .hpc-form > .hpc-fields, .hpc-fields { grid-template-columns: 1fr; } }
 @media (max-width: 560px) {
   .hpc-calculator { padding: var(--space-4, 16px); border-radius: var(--radius-control); }
   .hpc-form > .hpc-fields, .hpc-fields { grid-template-columns: 1fr 1fr; }
@@ -205,4 +204,14 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
   .hpc-total { flex-direction: column; }
   .total-mark { font-size: 1.75rem; }
   .hpc-page-head h1 { font-size: 1.75rem; }
+}
+/* one content edge: a block on the lines holds no second centred container */
+.hpc-below .ss-container, .hpc-hero .ss-container { grid-column: full; inline-size: auto; margin-inline: 0; padding-inline: 0; }
+.hpc-footer .ss-container, .hpc-footer .ss-footer-columns { padding-inline: 0; margin-inline: 0; inline-size: auto; }
+.hpc-footer-grid { grid-template-columns: repeat(auto-fit, minmax(10rem, 1fr)); }
+
+/* phone: one column; kept after the 560 rule so it wins at the same specificity */
+@media (max-width: 380px) {
+  .hpc-form > .hpc-fields, .hpc-fields { grid-template-columns: 1fr; }
+  .hpc-field select { font-size: 0.9375rem; }
 }
