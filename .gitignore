@@ -1,0 +1,14 @@
+# dependencies and build output
+node_modules/
+.next/
+out/
+dist/
+.tsbuildinfo
+tsconfig.tsbuildinfo
+next-env.d.ts
+# scratch, screenshots and the platform's plan
+.cache/
+shots/
+.shipsite/
+.env*
+*.tsbuildinfo

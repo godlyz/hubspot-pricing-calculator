@@ -13,24 +13,28 @@
   "sections": [
     {
       "id": "how-it-counts",
-      "title": "How the total is counted",
-      "body": "The calculator follows the order a HubSpot quote is built in: who needs a seat, which edition they sit on, how you pay, and what the account does each month.",
+      "title": "How to use it",
+      "body": "Five choices fill the first screen. Change any of them and the total below the button updates at once, with no page reload.",
       "steps": [
         {
           "title": "Pick your price list",
-          "body": "New customers in Europe buy one edition for the whole account, priced per seat. The US, and customers who bought before October 2026, still pay per hub. Every figure in the result comes from the list you choose."
+          "body": "The first select switches between US prices per hub and the UK or EU price per seat. New customers in Europe buy one edition for the whole account. The US, and customers who bought before October 2026, still pay per hub, so the Hub select only appears on the US list."
         },
         {
-          "title": "Add seats and the edition",
-          "body": "Enter how many people need a seat and whether they sit on Starter, Professional or Enterprise. Each account needs at least one full-access GTM Seat; a cheaper Ops Seat covers only automation, reporting and governance."
+          "title": "Set the edition and seats",
+          "body": "Choose Starter, Professional or Enterprise, then type how many people need a paid seat. Each account needs at least one full-access GTM Seat. The calculator counts anything below one as a single seat."
         },
         {
-          "title": "Choose monthly or annual billing",
-          "body": "An annual commitment usually lowers the per-seat price, and Enterprise is sold that way only. The result shows the monthly equivalent beside the amount billed once a year, so you never mistake one for the other."
+          "title": "Choose monthly or annual",
+          "body": "Billed monthly, the result shows what leaves your account each month. On the annual commitment it shows the single yearly invoice, the monthly equivalent and the first-year total together, so you can compare the two."
         },
         {
-          "title": "Add onboarding and credit use",
-          "body": "Professional and Enterprise require a paid onboarding program. HubSpot does not publish that price in Europe, so you type the amount you were quoted. The calculator then adds any credits you use above the monthly allowance."
+          "title": "Open More options for the extras",
+          "body": "The folded panel holds the costs that depend on how you use the account: credits over the monthly allowance, capacity packs, Ops Seats, US marketing contacts and the onboarding figure you were quoted. They start at zero, so leave them closed for a plain seat price."
+        },
+        {
+          "title": "Press Calculate my cost",
+          "body": "The breakdown lists one line per cost, each with its arithmetic, and a note where a rule applies, such as Starter's 10-seat cap or an edition sold on annual commitment only. Copy puts the whole breakdown on your clipboard for a quote comparison."
         }
       ],
       "table": {
@@ -160,7 +164,7 @@
     {
       "id": "us-price-lists",
       "title": "US prices, per hub",
-      "body": "HubSpot displays a promotional \"starts at\" price with the list price struck through. Both are listed here as read on hubspot.com, so you can compare like with like.",
+      "body": "HubSpot displays a promotional \"starts at\" price with the list price struck through. Both are listed here as read on hubspot.com, so you can compare like with like. The calculator uses the promotional Starter price on annual commitment, as the pricing page shows it.",
       "table": {
         "caption": "US per-hub prices and what each tier includes",
         "columns": [
@@ -416,18 +420,18 @@
       "items": [
         {
           "title": "Pay-as-you-go",
-          "body": "Each credit above the monthly allowance costs €0.010, invoiced in blocks of ten after the month ends."
+          "body": "Each credit above the monthly allowance costs €0.010, invoiced in blocks of ten after the month ends. Enter the monthly average in Credits over the allowance and the line shows credits × rate × months."
         },
         {
           "title": "Capacity pack",
-          "body": "A pack adds 1,000 credits a month to your limit for the rest of the commitment, at €10 per pack per month."
+          "body": "A pack adds 1,000 credits a month to your limit for the rest of the commitment, at €10 per pack per month. Count packs in Capacity packs; the credits field covers only what you still spend beyond them."
         }
       ]
     },
     {
       "id": "worked-example",
       "title": "Two worked totals",
-      "body": "The arithmetic is open, so you can check it against your own quote line by line.",
+      "body": "Both totals are the samples that sit under the calculator. Choose Try this sample beside either one and its inputs fill the form and its result appears; Undo sample puts your own numbers back.",
       "steps": [
         {
           "title": "US: six sales seats on Sales Hub Professional, annual commitment",
