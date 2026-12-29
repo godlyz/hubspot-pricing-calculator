@@ -73,7 +73,8 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
 @media (max-width: 720px) { .hpc-footer-grid { grid-template-columns: 1fr 1fr; } .hpc-footer-brand { grid-column: 1 / -1; } }
 
 /* First screen: title, the tool, one line under it */
-.ss-lines > .hpc-hero { margin-inline: calc(-1 * var(--ss-gutter)); padding-inline: var(--ss-gutter); }
+.ss-lines > .hpc-hero { margin-inline: calc(-1 * var(--ss-gutter)); padding-inline: 0; }
+.hpc-hero > .ss-container { padding-inline: var(--ss-gutter); box-sizing: border-box; }
 .hpc-hero { background: var(--field); color: var(--text-on-field); padding: var(--space-5, 24px) 0 var(--space-7, 48px); }
 .hpc-title { text-align: center; font-size: var(--text-3, 1.75rem); line-height: 1.15; font-weight: 700; margin: 0 0 var(--space-5, 24px); letter-spacing: -0.01em; }
 .hpc-calculator { max-width: 1000px; margin: 0 auto; background: var(--surface); color: var(--text); border-radius: var(--radius); padding: clamp(16px, 2.5vw, 32px); }

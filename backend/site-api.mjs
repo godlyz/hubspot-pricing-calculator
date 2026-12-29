@@ -101,10 +101,12 @@ export async function handleSiteApi(request, env, pathname) {
       await env.DB.prepare("INSERT INTO shipsite_events (id, name, path, props, created_at) VALUES (?, ?, ?, ?, ?)")
         .bind(id, body.name, path, JSON.stringify(props), new Date().toISOString()).run();
     } catch (error) {
+      // A store that cannot take the record must never fail the visitor's page: the
+      // event is dropped and the answer says so.
       console.error("event-store-failed:", error?.message);
-      return json({ ok: false, error: "not_stored" }, 503);
+      return json({ ok: true, stored: false }, 202);
     }
-    return json({ ok: true }, 202);
+    return json({ ok: true, stored: true }, 202);
   }
 
   return null;
