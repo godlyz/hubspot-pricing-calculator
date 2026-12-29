@@ -33,7 +33,7 @@ function HomeSection({ section }: { section: PageSection }) {
   const items = (section.items ?? section.steps ?? []).map((item) => ({ title: item.title, text: item.body }));
   return (
     <Section id={section.id} title={section.title}>
-      {section.body ? <p>{section.body}</p> : null}
+      {section.body ? <p>{renderCopy(section.body)}</p> : null}
       {items.length ? <Points items={items} /> : null}
     </Section>
   );
@@ -54,7 +54,7 @@ export default function HomePage({ content, config }: { content: PageContent; co
           <Container>
             <h1 className="hpc-title" id="cost-title">{content.h1}</h1>
             <CostCalculator t={ui} language={config.language} samples={SAMPLES} renderLine={breakdownLines} />
-            {content.heroText ? <p className="hpc-lede">{content.heroText}</p> : null}
+            {content.heroText ? <p className="hpc-lede">{renderCopy(content.heroText)}</p> : null}
           </Container>
         </section>
         <div className="hpc-below">
@@ -73,4 +73,22 @@ export default function HomePage({ content, config }: { content: PageContent; co
       <SiteFooter config={config} />
     </>
   );
+}
+
+
+function renderCopy(value: string) {
+  const text = String(value ?? "");
+  const chunks = text.split(/(\*\*[^*]+\*\*|\[[^\]]+\]\([^)\s]+\))/g);
+  return chunks.map((chunk, index) => {
+    const bold = /^\*\*([^*]+)\*\*$/.exec(chunk);
+    if (bold) return <strong key={index}>{bold[1]}</strong>;
+    const link = /^\[([^\]]+)\]\(([^)\s]+)\)$/.exec(chunk);
+    if (!link) return chunk;
+    const label = link[1];
+    const href = link[2];
+    if (href.startsWith("https://")) {
+      return <a key={index} href={href} data-prose-link="" rel="nofollow noopener" target="_blank">{label}</a>;
+    }
+    return <a key={index} href={href} data-prose-link="">{label}</a>;
+  });
 }

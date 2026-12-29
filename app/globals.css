@@ -13,7 +13,7 @@
    rounded-control → var(--radius-control), …); a variable the site does not
    define paints nothing. Rename, extend or delete it as the design needs. */
 @theme inline {
-  --color-background: var(--background);
+  --color-background: var(--field);
   --color-surface: var(--surface);
   --color-surface-alt: var(--surface-alt);
   --color-foreground: var(--text);
@@ -62,17 +62,19 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
 .hpc-header a:hover { color: var(--accent); }
 .hpc-header .ss-brand-name { color: var(--text-on-field); font-family: var(--font-display); font-weight: 700; max-width: 14rem; white-space: normal; line-height: 1.15; }
 .hpc-header a[aria-current="page"] { color: var(--accent); }
-.hpc-footer { background: var(--background); color: var(--text-on-field); }
+.hpc-footer { background: var(--field); color: var(--text-on-field); }
 .hpc-footer a { color: var(--text-on-field); text-decoration: underline; text-decoration-color: var(--muted-on-field); text-underline-offset: 3px; }
 .hpc-footer a:hover { color: var(--accent); }
 .hpc-footer-title { font-family: var(--font-display); font-weight: 700; margin: 0 0 var(--space-3, 12px); }
 .hpc-footer-group li { margin: 0 0 var(--space-2, 8px); }
-.hpc-footer-grid { display: grid; grid-template-columns: minmax(14rem, 2fr) repeat(auto-fit, minmax(10rem, 1fr)); gap: var(--space-6, 32px); align-items: start; }
+.hpc-footer-grid { display: grid; justify-items: start; grid-template-columns: minmax(14rem, 2fr) repeat(auto-fit, minmax(10rem, 1fr)); gap: var(--space-6, 32px); align-items: start; }
+.hpc-footer-brand { justify-self: stretch; min-width: 0; }
 .hpc-footer-brand .ss-brand-name { font-family: var(--font-display); font-weight: 700; }
 @media (max-width: 720px) { .hpc-footer-grid { grid-template-columns: 1fr 1fr; } .hpc-footer-brand { grid-column: 1 / -1; } }
 
 /* First screen: title, the tool, one line under it */
-.hpc-hero { background: var(--background); color: var(--text-on-field); padding: var(--space-5, 24px) 0 var(--space-7, 48px); }
+.ss-lines > .hpc-hero { margin-inline: calc(-1 * var(--ss-gutter)); padding-inline: var(--ss-gutter); }
+.hpc-hero { background: var(--field); color: var(--text-on-field); padding: var(--space-5, 24px) 0 var(--space-7, 48px); }
 .hpc-title { text-align: center; font-size: var(--text-3, 1.75rem); line-height: 1.15; font-weight: 700; margin: 0 0 var(--space-5, 24px); letter-spacing: -0.01em; }
 .hpc-calculator { max-width: 1000px; margin: 0 auto; background: var(--surface); color: var(--text); border-radius: var(--radius); padding: clamp(16px, 2.5vw, 32px); }
 .hpc-lede { max-width: 52rem; margin: var(--space-5, 24px) auto 0; text-align: center; color: var(--text-on-field); font-size: var(--text-1, 1.0625rem); line-height: 1.6; }
@@ -85,7 +87,7 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
 .hpc-field { display: grid; gap: 6px; font-size: 0.875rem; font-weight: 600; color: var(--text); min-width: 0; }
 .hpc-field select, .hpc-field input, .hpc-form .ss-field input, .hpc-form .ss-field textarea {
   appearance: none; -webkit-appearance: none; width: 100%; min-height: 46px; padding: 10px 14px;
-  font: inherit; font-weight: 400; font-size: 1rem; color: var(--text); background: var(--field);
+  font: inherit; font-weight: 400; font-size: 1rem; color: var(--text); background: var(--text-on-field);
   border: 1px solid var(--field-edge); border-radius: var(--radius-control); transition: border-color 120ms, background-color 120ms;
 }
 .hpc-field select { padding-right: 40px; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='10' viewBox='0 0 16 10'%3E%3Cpath d='M1 1l7 7 7-7' fill='none' stroke='%230F2437' stroke-width='2'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 14px center; cursor: pointer; }
@@ -106,7 +108,7 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
 .hpc-primary:active { background: var(--accent-press); color: var(--on-accent); transform: translateY(0); }
 .hpc-primary[aria-disabled="true"] { opacity: 0.55; cursor: not-allowed; transform: none; }
 .hpc-secondary {
-  display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: var(--field); color: var(--text);
+  display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; background: #FFFFFF; color: var(--text);
   font: inherit; font-weight: 600; border: 1px solid var(--text); border-radius: var(--radius-control); cursor: pointer; transition: background-color 120ms, transform 80ms;
 }
 .hpc-secondary:hover { background: var(--surface-alt); transform: translateY(var(--hover-shift)); }
@@ -160,7 +162,7 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
 .hpc-table figcaption { color: var(--muted); font-size: 0.875rem; padding-top: var(--space-3, 12px); }
 
 /* Inner pages: the title sits on the blue, the body on the surface */
-.hpc-page-head { background: var(--background); color: var(--text-on-field); padding: var(--space-7, 48px) 0; }
+.hpc-page-head { background: var(--field); color: var(--text-on-field); padding: var(--space-7, 48px) 0; }
 .hpc-page-head h1 { font-size: var(--text-4, 2.25rem); line-height: 1.1; font-weight: 700; margin: 0; letter-spacing: -0.01em; }
 .hpc-page-intro { max-width: 60ch; margin: var(--space-4, 16px) 0 0; font-size: 1.0625rem; line-height: 1.6; color: var(--text-on-field); }
 .hpc-page-head + .hpc-body { background: var(--surface); color: var(--text); }
@@ -192,6 +194,7 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
   .hpc-cols, .hpc-contact-grid { grid-template-columns: 1fr; }
   .hpc-aside { position: static; }
 }
+@media (max-width: 380px) { .hpc-form > .hpc-fields, .hpc-fields { grid-template-columns: 1fr; } }
 @media (max-width: 560px) {
   .hpc-calculator { padding: var(--space-4, 16px); border-radius: var(--radius-control); }
   .hpc-form > .hpc-fields, .hpc-fields { grid-template-columns: 1fr 1fr; }

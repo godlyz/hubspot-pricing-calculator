@@ -87,7 +87,9 @@ export async function handleSiteApi(request, env, pathname) {
       return json({ ok: false, error: "bad_request" }, 400);
     }
     if (SERVER_ONLY.has(body.name)) return json({ ok: false, error: "server_only" }, 400);
-    if (!env.DB) return json({ ok: false, error: "not_stored" }, 503);
+    // Without a bound database the event is accepted and dropped: a visitor's
+    // page must never fail on analytics. Stored once DB is bound.
+    if (!env.DB) return json({ ok: true, stored: false }, 202);
     const props = body.props && typeof body.props === "object" && !Array.isArray(body.props) ? { ...body.props } : {};
     // Never retain a session id in the aggregate record.
     delete props.sid; delete props.attempt_id; delete props.session_id;
