@@ -1,0 +1,64 @@
+{
+  "title": "Terms of Use | HubSpot Pricing Calculator",
+  "description": "The terms for using HubSpot Pricing Calculator: results are estimates from list prices, not quotes, and the site is independent and not affiliated with HubSpot.",
+  "h1": "Terms of Use",
+  "heroText": "These terms cover your use of HubSpot Pricing Calculator. By using the site you accept them. The short version: the results are estimates for planning, and HubSpot's own terms govern anything you buy.",
+  "ctas": [
+    {
+      "label": "Use the calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-the-results-are",
+      "title": "What the results are",
+      "body": "Every total is an estimate built from HubSpot's published list prices for its hubs and plans on the day you use the calculator. It is not a quoted price, an offer or a contract.",
+      "items": [
+        {
+          "title": "Prices change",
+          "body": "HubSpot can change a list price, an onboarding fee or what a plan includes at any time. Check with HubSpot before you commit to a budget."
+        },
+        {
+          "title": "Your inputs decide the result",
+          "body": "The calculator trusts the seat count, contact tier and onboarding choice you enter. A wrong input gives a wrong total."
+        }
+      ]
+    },
+    {
+      "id": "who-is-behind-the-site",
+      "title": "Who is behind the site",
+      "body": "This is an independent site run by its owner, not affiliated with, sponsored by or endorsed by HubSpot, Inc. HubSpot, Sales Hub, Marketing Hub and Service Hub are trademarks of HubSpot, Inc., used only to describe what the calculator prices. Questions go through the [contact page](/contact/)."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the calculator for your own budgeting, including for a client or employer. Do not resell its results as a paid service, scrape the site or try to disrupt it."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The site is provided free of charge and as is. To the extent the law allows, the owner is not liable for decisions, budgets or purchases made on the basis of a result. Nothing here limits rights you have by law."
+    },
+    {
+      "id": "changes-to-these-terms",
+      "title": "Changes to these terms",
+      "body": "When the site changes, these terms may be updated on this page. How messages are handled is set out in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "author": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "mainEntityOfPage": "https://site.example/terms/"
+  }
+}

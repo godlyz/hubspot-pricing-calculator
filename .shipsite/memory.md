@@ -1,0 +1,23 @@
+# Site memory
+
+<!-- site-memory/1 -->
+
+What this site's agents (the engineer, its repairs, the designer and the maker) decided and learned, so a mistake fixed once stays fixed.
+Every build, repair and design run reads it first. It is your file: edit, add or delete any line, and add sections of your own.
+One line per entry: `- date · what — why: reason (from where)`.
+An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
+
+## Owner decisions
+_(none yet)_
+
+## Never do
+_(none yet)_
+
+## Product decisions
+_(none yet)_
+
+## Open issues
+_(none yet)_
+
+## Lessons
+- 2026-12-29 · 首页首屏未做过像素渲染：本阶段站长 Cloudflare 浏览器额度用完，render_draft 跑不了；首屏落位（1440×900 与 390 宽）和蓝底上的文字对比度都只在源码层面核过。 — why: 下一轮额度恢复后，应先渲染一次首页，对照 use-bankrate-mortgage 检查工具是否占首屏 35% 以上、结果井是否在主按钮视野内，再交给构建。 (from run_f2e54d0f-cde-design)

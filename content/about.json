@@ -1,0 +1,77 @@
+{
+  "title": "About HubSpot Pricing Calculator | Who Runs It & How It Works",
+  "description": "Who runs HubSpot Pricing Calculator, how it works out the cost of sales seats, contact tiers and onboarding, and what it does not do. An independent site, not affiliated with HubSpot.",
+  "h1": "About HubSpot Pricing Calculator",
+  "heroText": "HubSpot Pricing Calculator is a free tool for small-business owners and sales leads who want a realistic HubSpot cost before they talk to a sales rep. You type in your team and customer numbers and get a total, with no account needed.",
+  "ctas": [
+    {
+      "label": "Estimate my HubSpot cost",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-a-result-is-made",
+      "title": "How a result is made",
+      "body": "The calculator takes the numbers that decide a HubSpot bill and applies the published list prices to them. It returns the line items and a total you can compare with a quoted price.",
+      "items": [
+        {
+          "title": "What you enter",
+          "body": "How many people need a sales seat, how many marketing contacts you hold, the contact tier that fits them, and whether you want onboarding."
+        },
+        {
+          "title": "What it returns",
+          "body": "The subscription cost per hub, such as Sales Hub, split out from the one-time onboarding fee, so you can see what recurs and what you pay once."
+        },
+        {
+          "title": "Where the numbers come from",
+          "body": "HubSpot's own price lists for its starter, professional and enterprise plans. When HubSpot changes a list, the result changes with it, so the total is a planning figure, not a contract."
+        }
+      ]
+    },
+    {
+      "id": "what-it-does-not-do",
+      "title": "What it does not do",
+      "body": "The site is built to answer one question: what will this cost. It deliberately stops there.",
+      "items": [
+        {
+          "title": "No quotes and no sales",
+          "body": "The result is an estimate from list prices. Only HubSpot can give you a binding quote, a term sheet or a contract."
+        },
+        {
+          "title": "No HubSpot account access",
+          "body": "The calculator never connects to a HubSpot portal, reads your subscription or changes anything in it."
+        },
+        {
+          "title": "No recommendations",
+          "body": "It shows what a plan costs, not which Customer Platform bundle you should buy. That decision depends on how your team works."
+        }
+      ]
+    },
+    {
+      "id": "who-runs-it",
+      "title": "Who runs it",
+      "body": "An independent site run by its owner, not affiliated with HubSpot. HubSpot, Sales Hub, Marketing Hub and Service Hub are trademarks of HubSpot, Inc., which has not reviewed or endorsed this calculator.\n\nIf a figure looks wrong or a plan you need is missing, [tell the site what you found](/contact/)."
+    },
+    {
+      "id": "start-a-calculation",
+      "title": "Start a calculation",
+      "body": "The calculator is on the home page, free and without sign-in."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "About HubSpot Pricing Calculator",
+    "author": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "mainEntityOfPage": "https://site.example/about/"
+  }
+}

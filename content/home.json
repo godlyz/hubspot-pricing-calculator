@@ -1,0 +1,603 @@
+{
+  "title": "HubSpot Pricing Calculator: Seats, Credits & Onboarding Costs",
+  "description": "Estimate HubSpot's monthly and annual cost for US, UK or EU pricing. Seats, contact tiers, credits, onboarding and quoted tiers, copied to your budget. Free, no sign-up.",
+  "h1": "HubSpot Pricing Calculator",
+  "heroText": "This free hubspot pricing calculator adds up what a HubSpot subscription really costs: seats, the edition or hub you pick, the credits your email and automation use, and the onboarding fee. You get a monthly figure, an annual figure and a first-year total you can copy straight into a budget. It runs in your browser, nothing you type is uploaded, and the result appears without a sign-up or an email address.",
+  "ctas": [
+    {
+      "label": "Copy my cost breakdown",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-it-counts",
+      "title": "How the total is counted",
+      "body": "The calculator follows the order a HubSpot quote is built in: who needs a seat, which edition they sit on, how you pay, and what the account does each month.",
+      "steps": [
+        {
+          "title": "Pick your price list",
+          "body": "New customers in Europe buy one edition for the whole account, priced per seat. The US, and customers who bought before October 2026, still pay per hub. Every figure in the result comes from the list you choose."
+        },
+        {
+          "title": "Add seats and the edition",
+          "body": "Enter how many people need a seat and whether they sit on Starter, Professional or Enterprise. Each account needs at least one full-access GTM Seat; a cheaper Ops Seat covers only automation, reporting and governance."
+        },
+        {
+          "title": "Choose monthly or annual billing",
+          "body": "An annual commitment usually lowers the per-seat price, and Enterprise is sold that way only. The result shows the monthly equivalent beside the amount billed once a year, so you never mistake one for the other."
+        },
+        {
+          "title": "Add onboarding and credit use",
+          "body": "Professional and Enterprise require a paid onboarding program. HubSpot does not publish that price in Europe, so you type the amount you were quoted. The calculator then adds any credits you use above the monthly allowance."
+        }
+      ],
+      "table": {
+        "caption": "What one action costs in credits on the seats-and-credits price list (HubSpot Product & Services Catalog Supplement)",
+        "columns": [
+          "Action",
+          "Monthly volume",
+          "Credits used"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Send one marketing email",
+              "1 to 10,000 sends",
+              "1.5"
+            ],
+            "status": "working",
+            "recordKey": "credit-email-1",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Send one marketing email",
+              "10,001 to 55,000 sends",
+              "0.50"
+            ],
+            "status": "working",
+            "recordKey": "credit-email-2",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Send one marketing email",
+              "55,001 to 100,000 sends",
+              "0.30"
+            ],
+            "status": "working",
+            "recordKey": "credit-email-3",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Execute one workflow action",
+              "1 to 10,000 actions",
+              "3"
+            ],
+            "status": "working",
+            "recordKey": "credit-workflow-1",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Execute one workflow action",
+              "10,001 to 55,000 actions",
+              "2"
+            ],
+            "status": "working",
+            "recordKey": "credit-workflow-2",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Add one calling minute above included capacity",
+              "Any volume",
+              "10"
+            ],
+            "status": "working",
+            "recordKey": "credit-calling",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Send one templated WhatsApp message",
+              "Any volume",
+              "20"
+            ],
+            "status": "working",
+            "recordKey": "credit-whatsapp",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Capture one accepted quote",
+              "Any volume",
+              "100"
+            ],
+            "status": "working",
+            "recordKey": "credit-quote",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "us-price-lists",
+      "title": "US prices, per hub",
+      "body": "HubSpot displays a promotional \"starts at\" price with the list price struck through. Both are listed here as read on hubspot.com, so you can compare like with like.",
+      "table": {
+        "caption": "US per-hub prices and what each tier includes",
+        "columns": [
+          "Hub and tier",
+          "Monthly billing",
+          "Annual commitment",
+          "Includes",
+          "Mandatory onboarding"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Sales Hub Starter",
+              "$20 per seat",
+              "$7 per seat per month (promotional)",
+              "Sales seats, 500 credits a month for AI features",
+              "None"
+            ],
+            "status": "working",
+            "recordKey": "us-sales-starter",
+            "evidenceRefs": [
+              "ev_076"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/pricing/sales"
+          },
+          {
+            "cells": [
+              "Sales Hub Professional",
+              "$100 per seat",
+              "$90 per seat per month",
+              "Sales seats, 3,000 credits a month",
+              "$1,500 one-time"
+            ],
+            "status": "working",
+            "recordKey": "us-sales-professional",
+            "evidenceRefs": [
+              "ev_076"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/pricing/sales"
+          },
+          {
+            "cells": [
+              "Sales Hub Enterprise",
+              "Not offered",
+              "$150 per seat per month",
+              "Sales seats, 5,000 credits a month",
+              "$3,500 one-time"
+            ],
+            "status": "working",
+            "recordKey": "us-sales-enterprise",
+            "evidenceRefs": [
+              "ev_076"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/pricing/sales"
+          },
+          {
+            "cells": [
+              "Marketing Hub Starter",
+              "$20 per seat",
+              "$7 per seat per month (promotional)",
+              "1,000 marketing contacts",
+              "None"
+            ],
+            "status": "working",
+            "recordKey": "us-marketing-starter",
+            "evidenceRefs": [
+              "ev_076"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/pricing"
+          },
+          {
+            "cells": [
+              "Marketing Hub Professional",
+              "$890 per month",
+              "$800 per month",
+              "3 core seats, 2,000 marketing contacts",
+              "$3,000 one-time"
+            ],
+            "status": "working",
+            "recordKey": "us-marketing-professional",
+            "evidenceRefs": [
+              "ev_064",
+              "ev_076"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://saascostaudit.com/crm-revops/hubspot-marketing-sales-hub-seat-and-contact-tier-calculator"
+          },
+          {
+            "cells": [
+              "Marketing Hub Enterprise",
+              "Not offered",
+              "$3,600 per month",
+              "5 core seats, 10,000 marketing contacts",
+              "$7,000 one-time"
+            ],
+            "status": "working",
+            "recordKey": "us-marketing-enterprise",
+            "evidenceRefs": [
+              "ev_064",
+              "ev_076"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://saascostaudit.com/crm-revops/hubspot-marketing-sales-hub-seat-and-contact-tier-calculator"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "europe-price-lists",
+      "title": "UK and EU prices, per seat",
+      "body": "New customers in Europe pick one edition for everyone on the account. HubSpot does not allow mixed editions, and Starter is limited to 10 paid seats.",
+      "table": {
+        "caption": "Seats-and-credits prices in pounds and euros",
+        "columns": [
+          "Edition",
+          "Monthly billing, per seat",
+          "Annual commitment, per seat per month",
+          "Credits included a month",
+          "Onboarding"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Starter (UK)",
+              "£9 (limited-time offer)",
+              "£7 (limited-time offer)",
+              "5,000",
+              "Not required"
+            ],
+            "status": "working",
+            "recordKey": "uk-starter",
+            "evidenceRefs": [
+              "ev_083",
+              "ev_086"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://dealuva.com/en/guides/hubspot-pricing"
+          },
+          {
+            "cells": [
+              "Professional (UK)",
+              "£90",
+              "£81",
+              "10,000",
+              "Required, price quoted to you"
+            ],
+            "status": "working",
+            "recordKey": "uk-professional",
+            "evidenceRefs": [
+              "ev_083",
+              "ev_086"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://dealuva.com/en/guides/hubspot-pricing"
+          },
+          {
+            "cells": [
+              "Enterprise (UK)",
+              "Not shown",
+              "£155",
+              "15,000",
+              "Required, price quoted to you"
+            ],
+            "status": "working",
+            "recordKey": "uk-enterprise",
+            "evidenceRefs": [
+              "ev_083",
+              "ev_086"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://dealuva.com/en/guides/hubspot-pricing"
+          },
+          {
+            "cells": [
+              "Starter (EU)",
+              "€10 (limited-time offer)",
+              "€7 (limited-time offer), list price €20",
+              "5,000",
+              "Not required"
+            ],
+            "status": "working",
+            "recordKey": "eu-starter",
+            "evidenceRefs": [
+              "ev_076",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Professional (EU), GTM Seat",
+              "€100",
+              "€90",
+              "10,000",
+              "Required, price quoted to you"
+            ],
+            "status": "working",
+            "recordKey": "eu-professional",
+            "evidenceRefs": [
+              "ev_076",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Professional or Enterprise (EU), Ops Seat",
+              "€50",
+              "€50",
+              "None extra",
+              "Covered by the GTM Seats"
+            ],
+            "status": "working",
+            "recordKey": "eu-ops-seat",
+            "evidenceRefs": [
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          },
+          {
+            "cells": [
+              "Enterprise (EU), GTM Seat",
+              "Not shown",
+              "€175",
+              "15,000",
+              "Required, price quoted to you"
+            ],
+            "status": "working",
+            "recordKey": "eu-enterprise",
+            "evidenceRefs": [
+              "ev_076",
+              "ev_077"
+            ],
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "extra-credits-cost",
+      "title": "What extra credits cost",
+      "body": "Credits reset every month and unused ones do not roll over. The calculator charges any use above your edition's allowance at the pay-as-you-go rate.",
+      "items": [
+        {
+          "title": "Pay-as-you-go",
+          "body": "Each credit above the monthly allowance costs €0.010, invoiced in blocks of ten after the month ends."
+        },
+        {
+          "title": "Capacity pack",
+          "body": "A pack adds 1,000 credits a month to your limit for the rest of the commitment, at €10 per pack per month."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "Two worked totals",
+      "body": "The arithmetic is open, so you can check it against your own quote line by line.",
+      "steps": [
+        {
+          "title": "US: six sales seats on Sales Hub Professional, annual commitment",
+          "body": "6 seats × $90 × 12 months = $6,480. Add the $1,500 onboarding fee: the first year is $7,980, or $540 per seat per month in year one. Billed monthly instead, the same team pays $600 a seat."
+        },
+        {
+          "title": "EU: eight seats on Professional, annual commitment, 4,000 credits over the allowance each month",
+          "body": "8 seats × €90 × 12 = €8,640. Overage: 4,000 credits × €0.010 × 12 = €480. Add the onboarding amount HubSpot quoted you; with a €3,000 quote the first year is €12,120."
+        }
+      ]
+    },
+    {
+      "id": "what-changed",
+      "title": "What changed in October 2026",
+      "body": "HubSpot moved its new European customers from per-hub subscriptions to one edition per account. Two rules follow from that.",
+      "items": [
+        {
+          "title": "Contacts became a record allowance",
+          "body": "Marketing contacts are no longer billed on the new price list. Each edition holds a set number of CRM records instead, 25,000 on Starter."
+        },
+        {
+          "title": "Automation and email draw on credits",
+          "body": "On per-hub pricing a marketing email uses no credits. On the seats-and-credits list every send and workflow action reduces the monthly pool, so the bill grows with activity as well as headcount."
+        }
+      ]
+    },
+    {
+      "id": "what-it-leaves-out",
+      "title": "What the result leaves out",
+      "body": "The total is an estimate of subscription and onboarding cost only. Keep these outside it when you compare with a written quote.",
+      "items": [
+        {
+          "title": "Tax and add-ons",
+          "body": "Prices exclude VAT and sales tax, view-only seats and paid add-ons. Credits spent on AI agents are yours to add."
+        },
+        {
+          "title": "Contact tiers in the US",
+          "body": "Marketing Hub charges extra above the included marketing contacts in steps HubSpot prices per account. The calculator stops at the allowance shown in each tier."
+        },
+        {
+          "title": "Service Hub",
+          "body": "Service Hub is not in the US tables yet, so add its per-seat price from your quote by hand. On the European editions a paid seat already includes the service tools."
+        },
+        {
+          "title": "Prices move",
+          "body": "Promotional Starter prices and every figure here are checked against the date shown on each table. If a number no longer matches hubspot.com, [tell us through the contact form](/contact/) with the page you saw it on."
+        },
+        {
+          "title": "Who made this",
+          "body": "An independent site run by its owner, not affiliated with HubSpot. [About this site](/about/) says how it is run; [the privacy policy](/privacy/) explains why nothing you enter is stored. Some outbound links pay a commission, at no cost to you."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Get your HubSpot total",
+      "body": "Type your seats and copy the breakdown into your budget."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is this HubSpot pricing calculator free?",
+      "answer": "Yes. It is free, needs no account and shows the total straight away. The sums run in your browser on your own device."
+    },
+    {
+      "question": "How much is HubSpot per month?",
+      "answer": "It depends on the price list and the edition. On the new seats-and-credits list a paid seat runs from a promotional €7 or £7 a month on Starter to €175 or £155 on Enterprise with an annual commitment. In the US, Sales Hub seats run from $7 to $150 a month, and Marketing Hub Professional starts at $800 a month for three core seats."
+    },
+    {
+      "question": "Is the HubSpot onboarding fee mandatory?",
+      "answer": "Yes on Professional and Enterprise. In the US it is a fixed one-time amount, shown in the table above. In Europe it is still required, but HubSpot quotes the price, so you enter the figure you were given."
+    },
+    {
+      "question": "Does HubSpot charge for marketing contacts any more?",
+      "answer": "Not on the seats-and-credits price list for new European customers, which uses a record allowance per edition. On per-hub pricing, Marketing Hub still includes a marketing contact allowance and bills extra above it."
+    },
+    {
+      "question": "Is HubSpot cheaper billed annually?",
+      "answer": "Usually. Professional drops from €100 to €90 a seat and from £90 to £81, and US Sales Hub Professional from $100 to $90. Enterprise is sold on annual commitment only, and the lowest Starter prices are limited-time offers that need checking on the day you buy."
+    },
+    {
+      "question": "Can I mix Starter and Professional seats on one account?",
+      "answer": "No. On the seats-and-credits price list everyone on the account sits on the same edition. Starter also stops at 10 paid seats, so a larger team moves up to Professional."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://site.example/#website",
+        "url": "https://site.example/",
+        "name": "Hubspot Pricing Calculator",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://site.example/#app",
+        "name": "HubSpot Pricing Calculator",
+        "url": "https://site.example/",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "Any",
+        "inLanguage": "en",
+        "description": "Free browser calculator that adds up HubSpot seats, credits and onboarding into monthly, annual and first-year totals.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://site.example/#organization",
+          "name": "Hubspot Pricing Calculator",
+          "url": "https://site.example/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://site.example/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is this HubSpot pricing calculator free?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. It is free, needs no account and shows the total straight away. The sums run in your browser on your own device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How much is HubSpot per month?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "It depends on the price list and the edition. On the new seats-and-credits list a paid seat runs from a promotional €7 or £7 a month on Starter to €175 or £155 on Enterprise with an annual commitment. In the US, Sales Hub seats run from $7 to $150 a month, and Marketing Hub Professional starts at $800 a month for three core seats."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is the HubSpot onboarding fee mandatory?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes on Professional and Enterprise. In the US it is a fixed one-time amount, shown in the table above. In Europe it is still required, but HubSpot quotes the price, so you enter the figure you were given."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does HubSpot charge for marketing contacts any more?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not on the seats-and-credits price list for new European customers, which uses a record allowance per edition. On per-hub pricing, Marketing Hub still includes a marketing contact allowance and bills extra above it."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is HubSpot cheaper billed annually?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Usually. Professional drops from €100 to €90 a seat and from £90 to £81, and US Sales Hub Professional from $100 to $90. Enterprise is sold on annual commitment only, and the lowest Starter prices are limited-time offers that need checking on the day you buy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I mix Starter and Professional seats on one account?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. On the seats-and-credits price list everyone on the account sits on the same edition. Starter also stops at 10 paid seats, so a larger team moves up to Professional."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

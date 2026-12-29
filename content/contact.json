@@ -1,0 +1,71 @@
+{
+  "title": "Contact Us | HubSpot Pricing Calculator",
+  "description": "Report a HubSpot price or limit that looks wrong, ask for a missing feature, or request deletion of a message. Use the contact form and include your inputs so the site can check them.",
+  "h1": "Contact us",
+  "heroText": "Use the form on this page to report a figure that looks wrong, ask for something the calculator is missing, or request that a message be deleted. Include your inputs and the result you expected, and the site's owner reads every message.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "what-to-write-about",
+      "title": "What to write about",
+      "body": "The more exact the message, the faster it can be checked.",
+      "items": [
+        {
+          "title": "A price or total that looks wrong",
+          "body": "Name the hub and plan, such as Sales Hub Starter or Enterprise, the number of sales seats, the contact tier and onboarding choice you entered, the result you saw and the figure you expected."
+        },
+        {
+          "title": "A plan or cost that is missing",
+          "body": "Say which hub, tier or extra cost the calculator should cover and where you saw it priced. Include a link to HubSpot's page if you have one."
+        },
+        {
+          "title": "Something else about the calculator",
+          "body": "Describe what you were trying to work out and where the tool stopped short of it."
+        },
+        {
+          "title": "A privacy request",
+          "body": "Ask for a copy or the deletion of a message you sent. Quote the date you sent it and the address you gave, so the right message is found."
+        }
+      ]
+    },
+    {
+      "id": "what-happens-next",
+      "title": "What happens next",
+      "body": "Messages sent through the form reach the site's owner and are kept only to answer them, as described in the [privacy policy](/privacy/). The form is the one way to reach the site.\n\nFor corrections, the price lists are checked against HubSpot's own pages and the calculator is fixed when a figure is out of date."
+    },
+    {
+      "id": "what-this-site-cannot-help-with",
+      "title": "What this site cannot help with",
+      "body": "This is an independent site run by its owner, not affiliated with HubSpot.",
+      "items": [
+        {
+          "title": "Your HubSpot subscription",
+          "body": "Billing, upgrades, seat changes and quoted price negotiations go to your HubSpot account manager or HubSpot support."
+        },
+        {
+          "title": "Advice on which plan to buy",
+          "body": "The calculator shows what each plan costs. Choosing one is a decision about how your team sells and markets."
+        }
+      ]
+    },
+    {
+      "id": "try-the-calculator-first",
+      "title": "Try the calculator first",
+      "body": "Many questions are answered by running your own numbers through the [HubSpot pricing calculator](/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Contact us",
+    "author": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "mainEntityOfPage": "https://site.example/contact/"
+  }
+}

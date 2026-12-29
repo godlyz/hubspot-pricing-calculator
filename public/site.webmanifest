@@ -1,0 +1,16 @@
+{
+  "name": "Hubspot Pricing Calculator",
+  "short_name": "Hubspot Pricing Calculat",
+  "description": "Estimate HubSpot's monthly and annual cost for US, UK or EU pricing. Seats, contact tiers, credits, onboarding and quoted tiers, copied to your budget. Free, no sign-up.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#143a5a",
+  "theme_color": "#143a5a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
