@@ -17,7 +17,8 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
-_(none yet)_
+- 2026-12-30 · Contact storage still blocked: `wrangler d1 create hubspot-pricing-calculator-db` still fails with "maximum number of D1 databases for your account"; the owner's Cloudflare account is at its D1 cap and every existing dat — why: Re-verified 2026-12-30: d1 create errors server-side, and no database is this site's, so none can be deleted or bound; only the owner can upgrade the plan (raises the D1 limit) or delete one of their own other-site databases. (from run_c6f65d39-991)
+- 2026-12-29 · Contact messages are not stored: the preview Worker has no DB binding because the site has no D1 database; wrangler d1 create fails with "maximum number of D1 databases for your account" (owner account limit reached on 2 — why: No database for this site exists and none can be created until the owner raises the limit or frees one; never bind another site's database. (from run_be13913d-606)
 
 ## Lessons
 - 2026-12-29 · 首页首屏未做过像素渲染：本阶段站长 Cloudflare 浏览器额度用完，render_draft 跑不了；首屏落位（1440×900 与 390 宽）和蓝底上的文字对比度都只在源码层面核过。 — why: 下一轮额度恢复后，应先渲染一次首页，对照 use-bankrate-mortgage 检查工具是否占首屏 35% 以上、结果井是否在主按钮视野内，再交给构建。 (from run_f2e54d0f-cde-design)
