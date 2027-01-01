@@ -17,7 +17,7 @@ function PriceTable({ section }: { section: PageSection }) {
           <tbody>
             {table.rows.map((row) => (
               <tr key={row.recordKey ?? row.cells[0]}>
-                {row.cells.map((cell, i) => (i === 0 ? <th key={i} scope="row">{cell}</th> : <td key={i}>{cell}</td>))}
+                {row.cells.map((cell, i) => (i === 0 ? <th key={i} scope="row">{renderCopy(cell)}</th> : <td key={i}>{renderCopy(cell)}</td>))}
               </tr>
             ))}
           </tbody>
@@ -29,11 +29,11 @@ function PriceTable({ section }: { section: PageSection }) {
 }
 
 function HomeSection({ section }: { section: PageSection }) {
-  if (section.table) return <PriceTable section={section} />;
   const items = (section.items ?? section.steps ?? []).map((item) => ({ title: item.title, text: item.body }));
   return (
     <Section id={section.id} title={section.title}>
       {section.body ? <p>{renderCopy(section.body)}</p> : null}
+      {section.table ? <PriceTable section={section} /> : null}
       {items.length ? <Points items={items} /> : null}
     </Section>
   );

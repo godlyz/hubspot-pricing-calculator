@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Container, PrimaryAction, Section } from "@/components/Layout";
+import { Container, PrimaryAction, Points, Section } from "@/components/Layout";
 import { PageShell } from "@/components/native/InnerPage";
 import type { PageContent, SiteConfig } from "@/lib/content";
 import { uiStringsFor } from "@/lib/ui-strings";
@@ -34,7 +34,13 @@ export default function ContactPage({ content, config }: { content: PageContent;
         <div className="hpc-cols">
           <div className="hpc-prose">
             {content.sections.map((section) => (
-              <Section key={section.id} id={section.id} title={section.title} lead={section.body} />
+              <Section key={section.id} id={section.id} title={section.title} lead={section.body}>
+                {section.items?.length ? (
+                  <Points
+                    items={section.items.map((item) => ({ title: item.title, text: item.body }))}
+                  />
+                ) : null}
+              </Section>
             ))}
           </div>
           <form className="hpc-form" data-shipsite-contact onSubmit={submit} aria-busy={busy || undefined}>
