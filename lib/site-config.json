@@ -182,6 +182,17 @@
       "copyContractRef": "copy:c870125f428b086fe80df61f6d8f8701fbde450c534cb44156e08a2a0d9da183",
       "verdict": "not_applicable",
       "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "role": "guide",
+      "title": "How the HubSpot Pricing Calculator Works | Methodology",
+      "description": "Which HubSpot price lists this calculator uses and when they were checked, and how seats, contacts, credits, Ops Seats, capacity packs and onboarding become your total.",
+      "index": true,
+      "navLabel": "Methodology",
+      "lastModified": "2027-01-01",
+      "canonical": "/methodology/"
     }
   ],
   "nav": [
@@ -1361,6 +1372,10 @@
         {
           "label": "Contact",
           "href": "/contact/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
         }
       ]
     },

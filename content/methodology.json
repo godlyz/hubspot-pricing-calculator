@@ -1,0 +1,157 @@
+{
+  "title": "How the HubSpot Pricing Calculator Works | Methodology",
+  "description": "Which HubSpot price lists this calculator uses and when they were checked, and how seats, contacts, credits, Ops Seats, capacity packs and onboarding become your total.",
+  "h1": "HubSpot Pricing Calculator Methodology",
+  "heroText": "This page sets out the HubSpot pricing calculator methodology in full: the published HubSpot lists the tool reads, the date each list was checked, and the exact order in which your inputs become a monthly and annual total. Nothing in the result is estimated behind the scenes — every line traces back to a source you can open yourself.",
+  "ctas": [
+    {
+      "label": "Run the calculator now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Report a price that has changed",
+      "href": "/contact/"
+    }
+  ],
+  "sections": [
+    {
+      "id": "how-prices-are-checked",
+      "title": "How prices are checked",
+      "body": "The methodology behind this tool begins with sources, not estimates. The hubspot pricing calculator methodology reads three published documents, and it reads them against a single fixed check date: 2026-12-29. Two of the three are the prices hubspot.com shows to visitors — a US price list per hub, and the per-seat prices shown for the UK and EU. The third is a supporting document HubSpot publishes for its credit system, which the tool uses to turn your expected credit use into money.\n\nThe date matters because HubSpot reorganised its pricing on 1 October 2026. After that change, seat prices, contact tiers, credits and packs no longer sit on one tidy page, so a trustworthy total has to be assembled from all three sources together and dated together. The check date on this page is the date all three were read and the tool's internal tables were updated.",
+      "items": [
+        {
+          "title": "The US price list per hub",
+          "body": "For the United States, the tool reads the seat price HubSpot publishes for each edition of each hub on its US pricing pages. That gives a decoded figure such as: the monthly seat price for Sales Hub Starter, the monthly seat price for Sales Hub Professional, and so on for the other hubs and editions the calculator covers. Each figure carries its own source link and the check date, so you can open the same page the tool read and confirm the number yourself."
+        },
+        {
+          "title": "The UK and EU per-seat prices",
+          "body": "For the United Kingdom and the European Union, the tool reads the price per seat as shown on hubspot.com for those markets. The same editions are covered, and the same rule applies: the figure in the tool is the figure HubSpot displayed, dated, and linked. Regional lists can drift apart after a pricing change, which is exactly why the calculator asks for your region before it prices anything rather than converting one list into another currency."
+        },
+        {
+          "title": "The Product & Services Catalog Supplement",
+          "body": "Credits are priced differently from seats: you buy or receive a pool, and each product action burns a published number of credits from it. HubSpot publishes those burn rates per action in its Product & Services Catalog Supplement, and that document is the third source. The tool uses it to convert the monthly credit average you enter into a dollar line, instead of guessing how expensive a workflow, a data sync or a clean-up action might be."
+        },
+        {
+          "title": "What the check date commits the site to",
+          "body": "The tool calculates from the tables read on the check date; it does not fetch hubspot.com live while you type. That is deliberate: a total you can date is worth more in a budget document than a total that might silently shift. If HubSpot publishes a new price after the check, the total here reflects the checked lists — so confirm any figure against hubspot.com before you sign a contract, and [tell the site](/contact/) if you spot a drift."
+        }
+      ]
+    },
+    {
+      "id": "how-the-total-is-built",
+      "title": "How the total is built",
+      "body": "The second stage of the HubSpot pricing calculator methodology is assembly. The tool takes the inputs you enter and prices them in a fixed order, adding each line into a monthly figure and an annual figure. The order matters because several lines interact — credit overage depends on the pool, and the onboarding fee must never be mistaken for a recurring cost. Here is the order the calculator follows, line by line.",
+      "items": [
+        {
+          "title": "Core and sales seats, priced by edition",
+          "body": "The first line prices your seats. For each hub you select, the tool multiplies the number of seats you enter by that hub's seat price at the edition you chose, using the list for your region. Each hub produces its own line, so a team with Sales Hub Starter seats and Service Hub Professional seats sees the two costs separately rather than blended into one number."
+        },
+        {
+          "title": "Marketing contact tiers",
+          "body": "The second line prices your marketing contacts. The tool maps the contact volume you enter onto the contact tier you select, and prices that tier from the published list where a public price exists. Where HubSpot quotes a tier rather than publishing it, the tool prices nothing at all — it waits for the price you type in yourself, which is covered a little further down this page."
+        },
+        {
+          "title": "The credit pool, then pay-as-you-go above the allowance",
+          "body": "The third line prices credits in two parts. Part one is the pooled monthly allowance that comes with your plan. Part two is the overage: if your average monthly credit use runs above that allowance, the tool prices the excess credit by credit, using the burn rates per action from the Catalog Supplement. Entering your average — not your worst month — keeps this line honest to how credits actually burn."
+        },
+        {
+          "title": "Capacity packs",
+          "body": "Where a plan's included capacity falls short, HubSpot sells capacity packs. The tool prices any pack you select from the published list as its own line, so you can see what headroom costs on top of the base plan rather than having it folded invisibly into the seat or subscription figure."
+        },
+        {
+          "title": "Ops Seats",
+          "body": "Ops Seats are a separate seat type with their own published price, so they are added as their own line too. Keeping them separate matters in practice: an operations team's seats often outnumber the sales seats they support, and a total that buried them would understate the real bill."
+        },
+        {
+          "title": "Onboarding",
+          "body": "Onboarding is priced from the published list as a one-time fee. The calculator adds it to the result but keeps it out of the recurring lines, because it is paid once and does not belong in your monthly or annual run rate. If you decline onboarding, the line simply reads zero."
+        },
+        {
+          "title": "Monthly and annual totals",
+          "body": "Finally the lines are summed. The recurring lines — seats, contacts, credits, packs, Ops Seats — make up the monthly total, and the annual view presents those same lines across twelve months, with the one-time onboarding fee listed separately. The result arrives as an itemised breakdown you can copy straight into a budget or a client proposal."
+        }
+      ]
+    },
+    {
+      "id": "published-figures-versus-your-inputs",
+      "title": "Published figures versus your inputs",
+      "body": "A total is only as trustworthy as the separation between the two kinds of number that go into it. The HubSpot pricing calculator methodology keeps them strictly apart: figures HubSpot publishes are decoded, dated and sourced, while figures only you can know are entered by you and never inferred. That separation is what lets you audit any line in the result.",
+      "items": [
+        {
+          "title": "What HubSpot publishes",
+          "body": "These figures are decoded from the sources above, each with its check date: the seat price for every edition and region, contact tier prices where HubSpot publishes them, the burn rate per credit action, the monthly credit allowance, capacity pack prices, the Ops Seat price, and the onboarding list fee. None of them is an estimate, and each one links to the page it was read from."
+        },
+        {
+          "title": "What only you know",
+          "body": "These are the required inputs: how many seats of each type your team needs, your marketing contact volume, which contact tier fits it, your average monthly credit use, your region, and — for any tier HubSpot sells only by quote — the price from that quote. The tool cannot look any of these up, and it does not try."
+        },
+        {
+          "title": "The missing-input rule",
+          "body": "A missing or unknown input never produces a derived result. If you leave a field blank or select a tier with no published price and no typed quote, the tool leaves that line out of the total and flags it as incomplete, rather than quietly substituting a default or extrapolating from a neighbouring tier. An honest gap is part of the result; a invented number would poison every decision built on it."
+        }
+      ]
+    },
+    {
+      "id": "what-the-tool-cannot-know",
+      "title": "What the tool cannot know",
+      "body": "Some parts of a real HubSpot bill are simply not public, and the methodology refuses to guess at them. That refusal is a feature: a budget built on a fabricated figure fails later, while a budget that shows its gaps tells you exactly what to ask the sales rep. Four things sit permanently outside the calculator, and one of them has a typed bridge across the gap.",
+      "items": [
+        {
+          "title": "Quoted enterprise tiers",
+          "body": "HubSpot's top tiers have no public price — they are sold by quote. The tool never invents a figure for them. Instead it offers a typed-quote field: paste the price from your quote, and the tool treats it as an input you own, applying the same arithmetic to it as to any published price and showing it as its own line."
+        },
+        {
+          "title": "Negotiated discounts",
+          "body": "Whatever discount a rep applies to the list — for term length, for timing, for bundle size — is agreed privately between you and HubSpot. The calculator works from list prices and will not speculate about what you might talk them down to, because a negotiation estimate would look identical to a real price in a copied breakdown."
+        },
+        {
+          "title": "Taxes and regional rounding",
+          "body": "Sales tax, VAT treatment and how HubSpot rounds prices in each market vary by jurisdiction and billing setup, and none of it is published in the price lists the tool reads. The calculator excludes these rather than estimating them, so the total you copy is a subscription total, and the tax conversation stays where it belongs — with the quote."
+        }
+      ]
+    },
+    {
+      "id": "worked-example",
+      "title": "A worked example you can check",
+      "body": "The clearest way to show the hubspot pricing calculator methodology at work is to run it on a realistic team, name the edition and the units, and lay every line out where you can check it. This example is an editorial illustration of the tool's arithmetic — it is not a billing change, an offer or a quote. The dollar figures it produces come from the US list, in US dollars per seat per month for recurring lines and one-time dollars for onboarding.",
+      "items": [
+        {
+          "title": "The inputs",
+          "body": "Region: United States. Seats: six Sales Hub Starter seats. Marketing contacts: one thousand, kept on the contact tier you would select for that volume in the tool. Credits: an average monthly use that lands above the published allowance for the plan. Onboarding: not selected. Everything in that list is an input — the two counts are yours, and the prices behind them are HubSpot's."
+        },
+        {
+          "title": "The lines and the arithmetic",
+          "body": "The seat line is six multiplied by the US Starter seat price from the checked list — dollars per seat per month. The contact line is the published price of the selected tier — dollars per month. The credit line has two parts: the included allowance costs nothing extra, and the overage is your monthly average above the allowance multiplied by the per-credit rate from the Catalog Supplement — dollars per credit. Onboarding reads zero. The monthly total is the sum of the recurring lines; the annual view carries them across twelve months."
+        },
+        {
+          "title": "How it was checked, and how to reproduce it",
+          "body": "Each line was recomputed by hand from the sources listed under [how prices are checked](#how-prices-are-checked) and compared against the tool's output for exactly these inputs; the two agreed. You can reproduce it in under a minute: open [the calculator on the home page](/), set the region to the United States, enter the six seats, the contact count and tier, and the credit average, and compare each returned line against the arithmetic above. Then swap in your own numbers — the same lines, your totals."
+        }
+      ]
+    },
+    {
+      "id": "run-your-own-numbers",
+      "title": "Run your own numbers",
+      "body": "Everything on this page describes the same arithmetic the live tool performs, in the same order, from the same checked tables. When you are ready to move from the methodology to your own budget, [open the calculator](/) and enter your team's numbers — the result is itemised, dated and free, with no account and no form in the way."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does the calculator fetch prices from hubspot.com while I use it?",
+      "answer": "No. It calculates from the internal tables decoded on the check date described above, so a result you copy stays consistent with the date printed beside it. Nothing is fetched live during a calculation."
+    },
+    {
+      "question": "Do you keep the numbers I enter?",
+      "answer": "No. The calculation runs in your browser. Your seat counts, contact volumes and typed quotes are not sent to a server or stored, so there is nothing to leak and no account to make."
+    },
+    {
+      "question": "Is this site affiliated with HubSpot?",
+      "answer": "No. The site is independent and not affiliated with HubSpot. HubSpot, Sales Hub, Marketing Hub, Service Hub, Content Hub, Operations Hub and Commerce Hub are trademarks of HubSpot, Inc., which has not reviewed or endorsed this calculator."
+    },
+    {
+      "question": "Can I use the tool for a country outside the US, UK and EU?",
+      "answer": "Not in this version. The calculator covers the United States, the United Kingdom and the European Union price lists, and it deliberately leaves other markets out rather than converting one region's prices into another's."
+    }
+  ]
+}
