@@ -147,10 +147,12 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
 .hpc-notes { margin: var(--space-4, 16px) 0 0; padding: 0; list-style: none; display: grid; gap: 6px; color: var(--muted); font-size: 0.9375rem; }
 .hpc-notes li::before { content: ""; display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-press); margin-right: 10px; vertical-align: 1px; }
 .hpc-result .hpc-secondary { margin-top: var(--space-4, 16px); }
-.hpc-samples { display: flex; flex-wrap: wrap; gap: var(--space-2, 8px) var(--space-5, 24px); margin-top: var(--space-4, 16px); padding-top: var(--space-3, 12px); font-size: 0.9375rem; }
+.hpc-samples { display: flex; flex-wrap: wrap; gap: var(--space-2, 8px) var(--space-5, 24px); margin-top: var(--space-5, 24px); font-size: 0.9375rem; }
 .hpc-sample { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 10px; }
-.hpc-sample-label { margin: 0; color: var(--muted); }
-.hpc-sample-label::first-letter { font-weight: 700; color: var(--text); }
+.hpc-sample-label { margin: 0; color: var(--muted-on-field); }
+.hpc-sample-label::first-letter { font-weight: 700; color: var(--text-on-field); }
+.hpc-samples .hpc-link { color: var(--link-on-field); }
+.hpc-samples .hpc-link:hover { color: var(--accent); }
 
 /* Below the tool */
 .hpc-below .ss-section { padding-top: var(--space-7, 48px); padding-bottom: var(--space-7, 48px); }

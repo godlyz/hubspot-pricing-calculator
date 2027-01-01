@@ -126,6 +126,7 @@ export default function CostCalculator({ t, language, samples, renderLine }: Pro
   const err = (key: string) => errorField === key ? <p className="hpc-field-error" id={`${id}-${key}-error`} role="alert">{error ? t[error as "errSeats"] : ""}</p> : null;
 
   return (
+    <>
     <div className="hpc-calculator" id="cost-calculator" data-shipsite-tool="hubspot-cost-calculator" data-capability="hubspot-cost-calculator" data-operation="formula" data-state={state === "idle" ? "idle" : state}>
       <form ref={formRef} onSubmit={onSubmit} noValidate className="hpc-form">
         <div className="hpc-fields">
@@ -148,15 +149,15 @@ export default function CostCalculator({ t, language, samples, renderLine }: Pro
             <input id="seats" name="seats" data-tool-input="seats" type="number" inputMode="numeric" min={1} step={1} placeholder="5" defaultValue={EMPTY_INPUT.seats} aria-invalid={errorField === "seats" || undefined} aria-describedby={describedBy("seats")} />
             {err("seats")}
           </label>
-          <label className="hpc-field"><span>{t.fBilling}</span>
-            <select id="billing" name="billing" data-tool-input="billing" defaultValue={EMPTY_INPUT.billing}>
-              <option value="monthly">{t.optMonthly}</option><option value="annual">{t.optAnnual}</option>
-            </select>
-          </label>
         </div>
         <details className="hpc-more">
           <summary>{t.fMore}</summary>
           <div className="hpc-fields">
+            <label className="hpc-field"><span>{t.fBilling}</span>
+              <select id="billing" name="billing" data-tool-input="billing" defaultValue={EMPTY_INPUT.billing}>
+                <option value="monthly">{t.optMonthly}</option><option value="annual">{t.optAnnual}</option>
+              </select>
+            </label>
             <label className="hpc-field"><span>{t.fCredits}</span>
               <input id="extra-credits" name="extra-credits" data-tool-input="extra-credits" type="number" inputMode="numeric" min={0} step={1} placeholder="0" defaultValue={EMPTY_INPUT["extra-credits"]} aria-describedby={describedBy("extra-credits")} />
               {err("extra-credits")}
@@ -217,8 +218,9 @@ export default function CostCalculator({ t, language, samples, renderLine }: Pro
           <p className="hpc-empty">{state === "error" ? (error ? t[error as "errSeats"] : "") : t.emptyResult}</p>
         )}
       </div>
+    </div>
 
-      <div className="hpc-samples" data-shipsite-sample>
+    <div className="hpc-samples" data-shipsite-sample>
         {samples.map((sample) => (
           <div className="hpc-sample" key={sample.id}>
             <p className="hpc-sample-label">{t.sampleLabel}: {sample.label}</p>
@@ -228,7 +230,7 @@ export default function CostCalculator({ t, language, samples, renderLine }: Pro
           </div>
         ))}
       </div>
-    </div>
+    </>
   );
 }
 
