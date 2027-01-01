@@ -35,7 +35,7 @@ const primary = {
   optEnterprise: "Enterprise",
   optMonthly: "Monthly",
   optAnnual: "Annual",
-  fMore: "More options: credits, Ops Seats, contacts, onboarding",
+  fMore: "More options",
   calculate: "Calculate my cost",
   copied: "Copied",
   copyFailed: "Copy failed. Select the lines and copy them by hand.",

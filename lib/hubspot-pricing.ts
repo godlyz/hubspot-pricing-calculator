@@ -150,8 +150,8 @@ export function calculateCost(input: CalculatorInput): CostResult {
 
 // The tool's worked examples: the page's two worked totals and the acceptance samples.
 export const SAMPLES: { id: string; label: string; input: CalculatorInput }[] = [
-  { id: "eu-pro", label: "EU Professional, 8 seats, 4,000 credits, €3,000 onboarding", input: { ...EMPTY_INPUT, "price-list": "eu", hub: "sales", tier: "professional", seats: 8, billing: "annual", "extra-credits": 4000, "onboarding-quote": 3000 } },
-  { id: "us-sales-pro", label: "US Sales Hub Professional, 6 seats, annual", input: { ...EMPTY_INPUT, "price-list": "us", hub: "sales", tier: "professional", seats: 6, billing: "annual" } },
+  { id: "eu-pro", label: "EU Professional, 8 seats", input: { ...EMPTY_INPUT, "price-list": "eu", hub: "sales", tier: "professional", seats: 8, billing: "annual", "extra-credits": 4000, "onboarding-quote": 3000 } },
+  { id: "us-sales-pro", label: "US Sales Hub Professional, 6 seats", input: { ...EMPTY_INPUT, "price-list": "us", hub: "sales", tier: "professional", seats: 6, billing: "annual" } },
   { id: "uk-starter", label: "UK Starter, 3 seats, monthly", input: { ...EMPTY_INPUT, "price-list": "uk", tier: "starter", seats: 3, billing: "monthly" } },
-  { id: "us-marketing-pro", label: "US Marketing Hub Professional, 4 seats, annual, 2,000 contacts", input: { ...EMPTY_INPUT, "price-list": "us", hub: "marketing", tier: "professional", seats: 4, billing: "annual", "marketing-contacts": 2000 } },
+  { id: "us-marketing-pro", label: "US Marketing Hub Professional, 4 seats", input: { ...EMPTY_INPUT, "price-list": "us", hub: "marketing", tier: "professional", seats: 4, billing: "annual", "marketing-contacts": 2000 } },
 ];

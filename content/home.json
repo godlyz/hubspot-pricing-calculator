@@ -157,8 +157,7 @@
             "observedAt": "2026-12-29",
             "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
           }
-        ],
-        "lastCheckedAt": "2026-12-29"
+        ]
       }
     },
     {
@@ -273,8 +272,7 @@
             "observedAt": "2026-12-29",
             "sourceUrl": "https://saascostaudit.com/crm-revops/hubspot-marketing-sales-hub-seat-and-contact-tier-calculator"
           }
-        ],
-        "lastCheckedAt": "2026-12-29"
+        ]
       }
     },
     {
@@ -409,8 +407,7 @@
             "observedAt": "2026-12-29",
             "sourceUrl": "https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement"
           }
-        ],
-        "lastCheckedAt": "2026-12-29"
+        ]
       }
     },
     {
@@ -432,16 +429,27 @@
       "id": "worked-example",
       "title": "Two worked totals",
       "body": "Both totals are the samples that sit under the calculator. Choose Try this sample beside either one and its inputs fill the form and its result appears; Undo sample puts your own numbers back.",
-      "steps": [
-        {
-          "title": "US: six sales seats on Sales Hub Professional, annual commitment",
-          "body": "6 seats × $90 × 12 months = $6,480. Add the $1,500 onboarding fee: the first year is $7,980, or $111 per seat per month in year one. Billed monthly instead, a seat costs $100 a month, so the same team pays $600 a month."
-        },
-        {
-          "title": "EU: eight seats on Professional, annual commitment, 4,000 credits over the allowance each month",
-          "body": "8 seats × €90 × 12 = €8,640. Overage: 4,000 credits × €0.010 × 12 = €480. Add the onboarding amount HubSpot quoted you; with a €3,000 quote the first year is €12,120."
-        }
-      ]
+      "table": {
+        "caption": "The two samples under the calculator, worked out line by line",
+        "columns": [
+          "Sample",
+          "Worked out"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "US: six sales seats on Sales Hub Professional, annual commitment",
+              "6 seats × $90 × 12 months = $6,480. Add the $1,500 onboarding fee: the first year is $7,980, or $111 per seat per month in year one. Billed monthly instead, a seat costs $100 a month, so the same team pays $600 a month."
+            ]
+          },
+          {
+            "cells": [
+              "EU: eight seats on Professional, annual commitment, 4,000 credits over the allowance each month",
+              "8 seats × €90 × 12 = €8,640. Overage: 4,000 credits × €0.010 × 12 = €480. Add the onboarding amount HubSpot quoted you; with a €3,000 quote the first year is €12,120."
+            ]
+          }
+        ]
+      }
     },
     {
       "id": "what-changed",
@@ -477,7 +485,7 @@
         },
         {
           "title": "Prices move",
-          "body": "Promotional Starter prices and every figure here are checked against the date shown on each table. If a number no longer matches hubspot.com, [tell us through the contact form](/contact/) with the page you saw it on."
+          "body": "Promotional Starter prices and every figure here move without notice. If a number no longer matches hubspot.com, [tell us through the contact form](/contact/) with the page you saw it on."
         },
         {
           "title": "Who made this",

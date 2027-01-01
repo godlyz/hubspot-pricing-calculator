@@ -1,6 +1,6 @@
+@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=IBM+Plex+Sans:wght@400;600&display=swap");
 @import "tailwindcss";
 @import "./frame-theme.css";
-@import url("https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@600;700;800&family=IBM+Plex+Sans:wght@400;600&display=swap");
 
 /* This site's stylesheet. It is the site's own file: its engineer writes the
    look here (the :root colour, font, radius and motion values, the base
@@ -51,7 +51,7 @@
   --font-display: "Hanken Grotesk", "Helvetica Neue", Arial, sans-serif;
   --font-text: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
   --field: #ffffff;
-  --field-edge: #8FA3B5;
+  --field-edge: #66798C;
   --hover-shift: -1px;
 }
 html body { font-family: var(--font-text); text-wrap: pretty; }
@@ -77,9 +77,10 @@ h1, h2, h3, h4, .hpc-title, .hpc-total strong { font-family: var(--font-display)
 .hpc-hero > .ss-container { padding-inline: var(--ss-gutter); box-sizing: border-box; }
 .hpc-hero { background: var(--field); color: var(--text-on-field); padding: var(--space-5, 24px) 0 var(--space-7, 48px); }
 .hpc-title { text-align: center; font-size: var(--text-3, 1.75rem); line-height: 1.15; font-weight: 700; margin: 0 0 var(--space-5, 24px); letter-spacing: -0.01em; }
-.hpc-calculator { max-width: 1000px; margin: 0 auto; background: var(--surface); color: var(--text); border-radius: var(--radius); padding: clamp(16px, 2.5vw, 32px); }
+.hpc-calculator { max-width: 1000px; margin: 0 auto; background: var(--surface); color: var(--text); border: 1px solid var(--field-edge); border-radius: var(--radius); box-shadow: 0 1px 2px rgba(20, 40, 60, 0.08), 0 8px 24px rgba(20, 40, 60, 0.12); padding: clamp(16px, 2.5vw, 32px); }
 .hpc-lede { max-width: 52rem; margin: var(--space-5, 24px) auto 0; text-align: center; color: var(--text-on-field); font-size: var(--text-1, 1.0625rem); line-height: 1.6; }
 .hpc-below { background: var(--surface); color: var(--text); }
+.hpc-table thead th { white-space: nowrap; }
 
 /* Controls: one family */
 .hpc-form { display: grid; gap: var(--space-4, 16px); }
