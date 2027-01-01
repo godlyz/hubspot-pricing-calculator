@@ -1382,5 +1382,8 @@
       ]
     }
   ],
-  "footerNote": "An independent site run by its owner, not affiliated with HubSpot. Results are estimates from published list prices, not quotes; some outbound links pay a commission at no cost to you."
+  "footerNote": "An independent site run by its owner, not affiliated with HubSpot. Results are estimates from published list prices, not quotes; some outbound links pay a commission at no cost to you.",
+  "analyticsTags": {
+    "ga4": "G-TYVM0V3L04"
+  }
 }

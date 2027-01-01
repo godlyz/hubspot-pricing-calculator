@@ -18,6 +18,14 @@ enabled = true
 [version_metadata]
 binding = "CF_VERSION_METADATA"
 
+# The site's own D1: first-party browser events (/api/_site/events) and the
+# contact form's messages (backend/site-api.mjs). Isolated per environment —
+# the preview Worker never writes QA data into the production database.
+[[d1_databases]]
+binding = "DB"
+database_name = "hubspot-pricing-calculator-events"
+database_id = "d198269a-268b-4132-a231-27b185a16f3c"
+
 [vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-be696417-08b-hubspot-pricing.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
@@ -42,6 +50,11 @@ binding = "CF_VERSION_METADATA"
 NEXT_PUBLIC_SITE_URL = "https://prj-be696417-08b-hubspot-pricing.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "preview"
 
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "hubspot-pricing-calculator-events-preview"
+database_id = "bc1705b3-9982-4c5c-8bee-573562edf10f"
+
 [env.production]
 name = "hubspot-pricing-calculator"
 workers_dev = true
@@ -61,3 +74,8 @@ binding = "CF_VERSION_METADATA"
 [env.production.vars]
 NEXT_PUBLIC_SITE_URL = "https://prj-be696417-08b-hubspot-pricing.shipsite-preview.dev"
 SHIPSITE_ENVIRONMENT = "production"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "hubspot-pricing-calculator-events"
+database_id = "d198269a-268b-4132-a231-27b185a16f3c"
