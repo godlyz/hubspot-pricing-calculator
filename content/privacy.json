@@ -1,0 +1,68 @@
+{
+  "title": "Privacy Policy | HubSpot Pricing Calculator",
+  "description": "What HubSpot Pricing Calculator collects: no account for the calculator, and only the messages you send through the contact form. How they are stored, used and deleted.",
+  "h1": "Privacy Policy",
+  "heroText": "HubSpot Pricing Calculator asks for very little. The calculator needs no account, name or email, and the only personal information the site receives is what you choose to write in the contact form.",
+  "ctas": [
+    {
+      "label": "Open the calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "the-calculator",
+      "title": "The calculator",
+      "body": "To work out a HubSpot cost, you enter numbers such as sales seats, marketing contacts and a contact tier. These are business figures, not personal data. You are not asked to register or sign in, and nothing you type is tied to an identity."
+    },
+    {
+      "id": "messages-you-send",
+      "title": "Messages you send",
+      "body": "When you use the [contact form](/contact/), the site stores your message and whatever details you put in it, including the contact address you give if you want a reply.",
+      "items": [
+        {
+          "title": "Why it is kept",
+          "body": "Only to read and answer your message, to correct a price you reported, or to handle a deletion request."
+        },
+        {
+          "title": "Who sees it",
+          "body": "The site's owner, through the site's own administration. It is not sold, rented or added to a mailing list."
+        },
+        {
+          "title": "How long it is kept",
+          "body": "As long as needed to deal with the request. You can ask for a copy or for deletion at any time."
+        }
+      ]
+    },
+    {
+      "id": "deleting-a-message",
+      "title": "Deleting a message",
+      "body": "Send a new message through the form quoting the date of the original and the address you gave, and ask for it to be deleted. The site then removes it and confirms by reply if you gave an address."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your rights",
+      "body": "Depending on where you live, you may have the right to see, correct or erase the messages you sent. The contact form handles each of these. Use of the site is also governed by the [terms of use](/terms/)."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as the tool used and whether it finished), never the numbers you typed into the calculator."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Privacy Policy",
+    "author": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "mainEntityOfPage": "https://site.example/privacy/"
+  }
+}

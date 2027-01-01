@@ -1,0 +1,29 @@
+{
+  "available": [
+    "/images/quote-desk.png",
+    "/images/vision-manifest.json",
+    "/images/entities/credit-email-1.svg",
+    "/images/entities/credit-email-2.svg",
+    "/images/entities/credit-email-3.svg",
+    "/images/entities/credit-workflow-1.svg",
+    "/images/entities/credit-workflow-2.svg",
+    "/images/entities/credit-calling.svg",
+    "/images/entities/credit-whatsapp.svg",
+    "/images/entities/credit-quote.svg",
+    "/images/entities/us-sales-starter.svg",
+    "/images/entities/us-sales-professional.svg",
+    "/images/entities/us-sales-enterprise.svg",
+    "/images/entities/us-marketing-starter.svg",
+    "/images/entities/us-marketing-professional.svg",
+    "/images/entities/us-marketing-enterprise.svg",
+    "/images/entities/uk-starter.svg",
+    "/images/entities/uk-professional.svg",
+    "/images/entities/uk-enterprise.svg",
+    "/images/entities/eu-starter.svg",
+    "/images/entities/eu-professional.svg",
+    "/images/entities/eu-ops-seat.svg",
+    "/images/entities/eu-enterprise.svg",
+    "/images/entities/none-required-by-the-calculator.svg"
+  ],
+  "missing": []
+}

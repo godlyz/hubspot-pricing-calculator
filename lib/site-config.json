@@ -1,0 +1,1386 @@
+{
+  "title": "HubSpot Pricing Calculator: Seats, Credits & Onboarding Costs",
+  "description": "Estimate HubSpot's monthly and annual cost for US, UK or EU pricing. Seats, contact tiers, credits, onboarding and quoted tiers, copied to your budget. Free, no sign-up.",
+  "brandName": "Hubspot Pricing Calculator",
+  "domain": "hubspot-pricing-calculator.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "HubSpot Pricing Calculator: Seats, Credits & Onboarding Costs",
+      "description": "Estimate HubSpot's monthly and annual cost for US, UK or EU pricing. Seats, contact tiers, credits, onboarding and quoted tiers, copied to your budget. Free, no sign-up.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "Calculator",
+      "role": "tool",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "786e58581901730abbdcdb9286b5b9bfe5bce1a51243ba260314dac1a79b676b",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:acc7bc5e311dddbdd771288b18669b0ebbf3317aeac9d1a29c1c0843d148f62e",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/about/",
+      "contentKey": "about",
+      "title": "About HubSpot Pricing Calculator | Who Runs It & How It Works",
+      "description": "Who runs HubSpot Pricing Calculator, how it works out the cost of sales seats, contact tiers and onboarding, and what it does not do. An independent site, not affiliated with HubSpot.",
+      "index": false,
+      "canonical": "/about/",
+      "navLabel": "About",
+      "role": "about",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/about/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "d0fe510bf210ad6c59321ff8ebd996b69e2091a80c309017d40b3409dd32a4f9",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:356805d3455470809cf0f2a14d2f54df890417ff09ca7036951f5222e4315bd5",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Us | HubSpot Pricing Calculator",
+      "description": "Report a HubSpot price or limit that looks wrong, ask for a missing feature, or request deletion of a message. Use the contact form and include your inputs so the site can check them.",
+      "index": false,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "b331e592274929224359259f9345ffad8a0d4e90dca261023bd1be309e75effe",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:73b67568540141fbd18edd180e37e00e4695ef85934c6ba73ef03e1d5138f2e3",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy | HubSpot Pricing Calculator",
+      "description": "What HubSpot Pricing Calculator collects: no account for the calculator, and only the messages you send through the contact form. How they are stored, used and deleted.",
+      "index": false,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "934d6d768c854cf527952a612a101d83c06379003f48e2fc6dec4b0ad0dd3959",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:bd6b0fc6efda430523bed194a1d0c0cb8cb98d27174b0f5eabe8e378f36e10ff",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Use | HubSpot Pricing Calculator",
+      "description": "The terms for using HubSpot Pricing Calculator: results are estimates from list prices, not quotes, and the site is independent and not affiliated with HubSpot.",
+      "index": false,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c1bb75ee499ce8881a5fea564ac9b28a9c1eca0e243e735f93e9ae99a505e2ca",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:6cbda4ed6da688bf3ba1aa6031934beed1c0c6581cd7ab4d0eecc464e1952c7a",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookie Policy | HubSpot Pricing Calculator",
+      "description": "How HubSpot Pricing Calculator uses cookies: the calculator itself needs no account or tracking cookie, and this page lists any that the site's hosting sets and how to control them.",
+      "index": false,
+      "canonical": "/cookies/",
+      "navLabel": "Cookie Policy | HubSpot Pricing Calculator",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "5815cb55a348fe6d0f65a607109b2f26688218777b10bee409d8655817926a87",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:c870125f428b086fe80df61f6d8f8701fbde450c534cb44156e08a2a0d9da183",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    }
+  ],
+  "nav": [
+    {
+      "label": "Calculator",
+      "href": "/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#143a5a",
+    "surface": "#f4f7f9",
+    "text": "#0f2437",
+    "accent": "#cde84e",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "Tool stage on a colour field, then one content column whose",
+    "navigationModel": "Header: mark and wordmark left, Calculator, About and Contac",
+    "heroComposition": "One compact title line, then the work card filling the width",
+    "radiusFamily": "14px on cards and the tool, 10px on controls, inner corners",
+    "buttonGeometry": "flat filled rounded rectangle, 48px high, sentence-case verb",
+    "surfaceTreatment": "a surface is its fill, one tone step from the ground; no out",
+    "backgroundTexture": "none; the harbour-blue field is flat colour",
+    "dataDisplay": "prices right-aligned in tabular figures with the list's symb",
+    "iconLanguage": "no icon set; only the drawn select arrow, the chevron and th",
+    "sectionSequence": [
+      "title-and-tool",
+      "short-answer",
+      "how-the-total-is-counted",
+      "us-prices",
+      "uk-and-eu-prices",
+      "extra-credits",
+      "worked-totals-with-one-figure",
+      "what-changed",
+      "what-it-leaves-out",
+      "closing-action-back-to-the-tool",
+      "questions"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "result figures rise 8px and fade in",
+      "the lime stroke wipes left to right under the total",
+      "a copy press announces Copied in place"
+    ],
+    "typeScale": 1.5,
+    "headingWeight": 650,
+    "headingCase": "none",
+    "contentMeasure": 82,
+    "maxWidth": 1200,
+    "colors": {
+      "background": "#143a5a",
+      "surface": "#f4f7f9",
+      "text": "#0f2437",
+      "accent": "#cde84e",
+      "secondary": "#9fd3f5",
+      "gradient": {
+        "angle": 195,
+        "from": "#2a4f59",
+        "to": "#4c6e56"
+      },
+      "font": "\"IBM Plex Sans\", \"Segoe UI\", sans-serif",
+      "headingFont": "\"Hanken Grotesk\", \"Segoe UI\", sans-serif"
+    },
+    "variantDefaults": {
+      "cards": "white paper cards, no icon, no border, a title and one parag",
+      "table": "white paper, header on the pale blue step, tabular figures r",
+      "faq": "closed questions, one chevron drawn in accent"
+    },
+    "aestheticDirection": "quote-sheet highlighter: harbour-blue field, cool white work",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.15,
+        "section": 1.2
+      },
+      "headingTracking": "-0.01em",
+      "displayFloorBoost": 1.05,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.5,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Six seats is not the quote.",
+      "lede": "Seats, edition, credits and onboarding added into a monthly, annual and first-year HubSpot total you can copy."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact title line, left on the content edge, nothing ab",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one white work card on the blue field: inputs and the primar",
+          "label": "HubSpot cost calculator",
+          "capability": "hubspot-cost-calculator",
+          "motion": "result figures rise 8px and fade in; the stroke wipes left t"
+        },
+        {
+          "type": "prose",
+          "variant": "the short answer, one paragraph under the tool on the conten",
+          "emphasis": "lead"
+        },
+        {
+          "type": "prose",
+          "source": "how-it-counts"
+        },
+        {
+          "type": "table",
+          "source": "how-it-counts",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "table",
+          "variant": "tabular figures, prices right-aligned, checked date in the c",
+          "source": "us-price-lists",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "table",
+          "variant": "tabular figures, prices right-aligned",
+          "source": "europe-price-lists",
+          "mobilePresentation": "cards"
+        },
+        {
+          "type": "cards",
+          "source": "extra-credits-cost"
+        },
+        {
+          "type": "prose",
+          "source": "worked-example"
+        },
+        {
+          "type": "media",
+          "variant": "attributed figure at the column's width with a small caption",
+          "source": "worked-example"
+        },
+        {
+          "type": "cards",
+          "source": "what-changed"
+        },
+        {
+          "type": "cards",
+          "source": "what-it-leaves-out"
+        },
+        {
+          "type": "actions",
+          "variant": "one accent-filled link whose words are the tool's own verb,",
+          "source": "closing"
+        },
+        {
+          "type": "faq",
+          "variant": "closed questions, one chevron in accent",
+          "source": "faq"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/about/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line and one lede on the content column",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "source": "how-a-result-is-made"
+          },
+          {
+            "type": "cards",
+            "source": "what-it-does-not-do"
+          },
+          {
+            "type": "prose",
+            "source": "who-runs-it"
+          },
+          {
+            "type": "actions",
+            "variant": "one accent-filled link to the home tool",
+            "source": "start-a-calculation"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line and one lede, with the site's contact",
+            "emphasis": "lead"
+          },
+          {
+            "type": "cards",
+            "source": "what-to-write-about"
+          },
+          {
+            "type": "prose",
+            "source": "what-happens-next"
+          },
+          {
+            "type": "cards",
+            "source": "what-this-site-cannot-help-with"
+          },
+          {
+            "type": "prose",
+            "source": "try-the-calculator-first"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "the-calculator"
+          },
+          {
+            "type": "prose",
+            "source": "messages-you-send"
+          },
+          {
+            "type": "prose",
+            "source": "deleting-a-message"
+          },
+          {
+            "type": "prose",
+            "source": "your-rights"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "what-the-results-are"
+          },
+          {
+            "type": "prose",
+            "source": "who-is-behind-the-site"
+          },
+          {
+            "type": "prose",
+            "source": "acceptable-use"
+          },
+          {
+            "type": "prose",
+            "source": "liability"
+          },
+          {
+            "type": "prose",
+            "source": "changes-to-these-terms"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "cookies-the-site-sets"
+          },
+          {
+            "type": "prose",
+            "source": "when-cookies-may-appear"
+          },
+          {
+            "type": "prose",
+            "source": "controlling-cookies"
+          },
+          {
+            "type": "prose",
+            "source": "more-information"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact title line, left on the content edge, nothing ab",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one white work card on the blue field: inputs and the primar",
+            "label": "HubSpot cost calculator",
+            "capability": "hubspot-cost-calculator",
+            "motion": "result figures rise 8px and fade in; the stroke wipes left t"
+          },
+          {
+            "type": "prose",
+            "variant": "the short answer, one paragraph under the tool on the conten",
+            "emphasis": "lead"
+          },
+          {
+            "type": "prose",
+            "source": "how-it-counts"
+          },
+          {
+            "type": "table",
+            "source": "how-it-counts",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "table",
+            "variant": "tabular figures, prices right-aligned, checked date in the c",
+            "source": "us-price-lists",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "table",
+            "variant": "tabular figures, prices right-aligned",
+            "source": "europe-price-lists",
+            "mobilePresentation": "cards"
+          },
+          {
+            "type": "cards",
+            "source": "extra-credits-cost"
+          },
+          {
+            "type": "prose",
+            "source": "worked-example"
+          },
+          {
+            "type": "media",
+            "variant": "attributed figure at the column's width with a small caption",
+            "source": "worked-example"
+          },
+          {
+            "type": "cards",
+            "source": "what-changed"
+          },
+          {
+            "type": "cards",
+            "source": "what-it-leaves-out"
+          },
+          {
+            "type": "actions",
+            "variant": "one accent-filled link whose words are the tool's own verb,",
+            "source": "closing"
+          },
+          {
+            "type": "faq",
+            "variant": "closed questions, one chevron in accent",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [],
+  "toolSpecs": [
+    {
+      "id": "hubspot-cost-calculator",
+      "title": "HubSpot cost calculator",
+      "jtbd": "Build an itemized HubSpot cost from the chosen inputs exactly as the page's two worked totals do. US per-hub list: Sales Hub Starter/Professional/Enterprise and Marketing Hub Starter cost seats × per-seat price × 12 on annual billing or × 1",
+      "inputs": [
+        {
+          "id": "price-list",
+          "kind": "select",
+          "label": "Price list",
+          "required": true,
+          "options": [
+            {
+              "value": "us",
+              "label": "US, per hub"
+            },
+            {
+              "value": "uk",
+              "label": "UK, per seat"
+            },
+            {
+              "value": "eu",
+              "label": "EU, per seat"
+            }
+          ]
+        },
+        {
+          "id": "hub",
+          "kind": "select",
+          "label": "Hub (US only)",
+          "options": [
+            {
+              "value": "sales",
+              "label": "Sales Hub"
+            },
+            {
+              "value": "marketing",
+              "label": "Marketing Hub"
+            }
+          ]
+        },
+        {
+          "id": "tier",
+          "kind": "select",
+          "label": "Edition or tier",
+          "required": true,
+          "options": [
+            {
+              "value": "starter",
+              "label": "Starter"
+            },
+            {
+              "value": "professional",
+              "label": "Professional"
+            },
+            {
+              "value": "enterprise",
+              "label": "Enterprise"
+            }
+          ]
+        },
+        {
+          "id": "seats",
+          "kind": "number",
+          "label": "Paid seats",
+          "placeholder": "5",
+          "required": true
+        },
+        {
+          "id": "billing",
+          "kind": "select",
+          "label": "Billing",
+          "required": true,
+          "options": [
+            {
+              "value": "monthly",
+              "label": "Monthly"
+            },
+            {
+              "value": "annual",
+              "label": "Annual commitment"
+            }
+          ]
+        },
+        {
+          "id": "extra-credits",
+          "kind": "number",
+          "label": "Credits over the allowance each month",
+          "placeholder": "0"
+        },
+        {
+          "id": "ops-seats",
+          "kind": "number",
+          "label": "Ops Seats (EU only)",
+          "placeholder": "0"
+        },
+        {
+          "id": "capacity-packs",
+          "kind": "number",
+          "label": "Capacity packs (1,000 credits each)",
+          "placeholder": "0"
+        },
+        {
+          "id": "marketing-contacts",
+          "kind": "number",
+          "label": "Marketing contacts (US only)",
+          "placeholder": "1000"
+        },
+        {
+          "id": "onboarding-quote",
+          "kind": "number",
+          "label": "Onboarding you were quoted (UK and EU)",
+          "placeholder": "0"
+        }
+      ],
+      "output": {
+        "label": "Cost breakdown",
+        "description": "Itemized lines (subscription, onboarding, extra credits, capacity packs), monthly equivalent, amount billed once a year or each month, and the first-year total under a lime stroke, with a Copy my cost"
+      },
+      "acceptance": [
+        {
+          "id": "us-sales-pro-annual",
+          "given": {
+            "price-list": "us",
+            "hub": "sales",
+            "tier": "professional",
+            "seats": "6",
+            "billing": "annual",
+            "extra-credits": "0",
+            "ops-seats": "0",
+            "capacity-packs": "0",
+            "marketing-contacts": "2000",
+            "onboarding-quote": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "$6,480"
+            },
+            {
+              "kind": "contains",
+              "value": "$1,500"
+            },
+            {
+              "kind": "contains",
+              "value": "$7,980"
+            }
+          ]
+        },
+        {
+          "id": "eu-pro-overage",
+          "given": {
+            "price-list": "eu",
+            "tier": "professional",
+            "seats": "8",
+            "billing": "annual",
+            "extra-credits": "4000",
+            "ops-seats": "0",
+            "capacity-packs": "0",
+            "onboarding-quote": "3000"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "€8,640"
+            },
+            {
+              "kind": "contains",
+              "value": "€480"
+            },
+            {
+              "kind": "contains",
+              "value": "€3,000"
+            },
+            {
+              "kind": "contains",
+              "value": "€12,120"
+            }
+          ]
+        },
+        {
+          "id": "uk-starter-monthly",
+          "given": {
+            "price-list": "uk",
+            "tier": "starter",
+            "seats": "3",
+            "billing": "monthly",
+            "extra-credits": "0",
+            "ops-seats": "0",
+            "capacity-packs": "0",
+            "onboarding-quote": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "£27"
+            },
+            {
+              "kind": "contains",
+              "value": "£324"
+            },
+            {
+              "kind": "not-contains",
+              "value": "Onboarding"
+            }
+          ]
+        },
+        {
+          "id": "us-marketing-pro",
+          "given": {
+            "price-list": "us",
+            "hub": "marketing",
+            "tier": "professional",
+            "seats": "4",
+            "billing": "annual",
+            "extra-credits": "0",
+            "ops-seats": "0",
+            "capacity-packs": "0",
+            "marketing-contacts": "2000",
+            "onboarding-quote": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "$9,600"
+            },
+            {
+              "kind": "contains",
+              "value": "$3,000"
+            },
+            {
+              "kind": "contains",
+              "value": "$12,600"
+            }
+          ]
+        },
+        {
+          "id": "eu-starter-12-seats",
+          "given": {
+            "price-list": "eu",
+            "tier": "starter",
+            "seats": "12",
+            "billing": "annual",
+            "extra-credits": "0",
+            "ops-seats": "0",
+            "capacity-packs": "0",
+            "onboarding-quote": "0"
+          },
+          "expect": [
+            {
+              "kind": "contains",
+              "value": "€1,008"
+            },
+            {
+              "kind": "contains",
+              "value": "10 paid seats"
+            },
+            {
+              "kind": "contains",
+              "value": "Professional"
+            }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "Every sum runs in the visitor's browser on static price tables; nothing typed is uploaded or stored."
+    }
+  ],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "formula"
+    ],
+    "requiresAuth": false,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "cd18569d7a6494aeaa0bfe6616191f84fdbe0327bfd681ad32e077b5218c2484",
+  "assetPlan": [
+    {
+      "path": "/images/quote-desk.png",
+      "subject": "A person at a desk reviewing a printed quote beside a laptop with a spreadsheet",
+      "purpose": "",
+      "alt": "A person at a desk comparing a printed quote with figures on a laptop",
+      "source": "https://images.pexels.com/photos/8296982/pexels-photo-8296982.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "sourcePage": "https://www.pexels.com/photo/a-person-with-a-laptop-8296982/",
+      "license": "pexels-license",
+      "attribution": "Mikhail Nilov via Pexels",
+      "kind": "decorative",
+      "role": "section-media",
+      "route": "/",
+      "sectionId": "worked-example",
+      "recordKey": null,
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null,
+      "treatment": "Set at the content column's width as an attributed figure with a small caption, the harbour blue as a thin frame on two sides only.",
+      "caption": "Checking a quote line by line against a spreadsheet is the moment these two totals are written for."
+    },
+    {
+      "path": "/images/entities/credit-email-1.svg",
+      "subject": "Send one marketing email",
+      "purpose": "",
+      "alt": "Send one marketing email",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-email-1",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credit-email-2.svg",
+      "subject": "Send one marketing email",
+      "purpose": "",
+      "alt": "Send one marketing email",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-email-2",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credit-email-3.svg",
+      "subject": "Send one marketing email",
+      "purpose": "",
+      "alt": "Send one marketing email",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-email-3",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credit-workflow-1.svg",
+      "subject": "Execute one workflow action",
+      "purpose": "",
+      "alt": "Execute one workflow action",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-workflow-1",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credit-workflow-2.svg",
+      "subject": "Execute one workflow action",
+      "purpose": "",
+      "alt": "Execute one workflow action",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-workflow-2",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credit-calling.svg",
+      "subject": "Add one calling minute above included capacity",
+      "purpose": "",
+      "alt": "Add one calling minute above included capacity",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-calling",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credit-whatsapp.svg",
+      "subject": "Send one templated WhatsApp message",
+      "purpose": "",
+      "alt": "Send one templated WhatsApp message",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-whatsapp",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/credit-quote.svg",
+      "subject": "Capture one accepted quote",
+      "purpose": "",
+      "alt": "Capture one accepted quote",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "credit-quote",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/us-sales-starter.svg",
+      "subject": "Sales Hub Starter",
+      "purpose": "",
+      "alt": "Sales Hub Starter",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "us-sales-starter",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/us-sales-professional.svg",
+      "subject": "Sales Hub Professional",
+      "purpose": "",
+      "alt": "Sales Hub Professional",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "us-sales-professional",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/us-sales-enterprise.svg",
+      "subject": "Sales Hub Enterprise",
+      "purpose": "",
+      "alt": "Sales Hub Enterprise",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "us-sales-enterprise",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/us-marketing-starter.svg",
+      "subject": "Marketing Hub Starter",
+      "purpose": "",
+      "alt": "Marketing Hub Starter",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "us-marketing-starter",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/us-marketing-professional.svg",
+      "subject": "Marketing Hub Professional",
+      "purpose": "",
+      "alt": "Marketing Hub Professional",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "us-marketing-professional",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/us-marketing-enterprise.svg",
+      "subject": "Marketing Hub Enterprise",
+      "purpose": "",
+      "alt": "Marketing Hub Enterprise",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "us-marketing-enterprise",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/uk-starter.svg",
+      "subject": "Starter (UK)",
+      "purpose": "",
+      "alt": "Starter (UK)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "uk-starter",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/uk-professional.svg",
+      "subject": "Professional (UK)",
+      "purpose": "",
+      "alt": "Professional (UK)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "uk-professional",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/uk-enterprise.svg",
+      "subject": "Enterprise (UK)",
+      "purpose": "",
+      "alt": "Enterprise (UK)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "uk-enterprise",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/eu-starter.svg",
+      "subject": "Starter (EU)",
+      "purpose": "",
+      "alt": "Starter (EU)",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "eu-starter",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/eu-professional.svg",
+      "subject": "Professional (EU), GTM Seat",
+      "purpose": "",
+      "alt": "Professional (EU), GTM Seat",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "eu-professional",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/eu-ops-seat.svg",
+      "subject": "Professional or Enterprise (EU), Ops Seat",
+      "purpose": "",
+      "alt": "Professional or Enterprise (EU), Ops Seat",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "eu-ops-seat",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/eu-enterprise.svg",
+      "subject": "Enterprise (EU), GTM Seat",
+      "purpose": "",
+      "alt": "Enterprise (EU), GTM Seat",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "eu-enterprise",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/none-required-by-the-calculator.svg",
+      "subject": "None required by the calculator",
+      "purpose": "",
+      "alt": "None required by the calculator",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "None required by the calculator",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{--background:#143A5A;--surface:#F4F7F9;--surface-alt:#E3EEF8;--text:#0F2437;--text-on-field:#F4F7F9;--muted:#5B6E80;--muted-on-field:#B9CBD9;--accent:#CDE84E;--accent-press:#A6C42E;--accent-hover:#B9D63A;--on-accent:#0F2437;--link:#1F5F9E;--link-on-field:#9FD3F5;--line:#8FA3B5;--radius:14px;--radius-control:10px;--error:#B3261E}\nhtml{background:var(--background)}\nbody{color:var(--text);font-variant-numeric:tabular-nums;line-height:1.6}\n.ss-header,.ss-hero,.ss-footer{color:var(--text-on-field)}\n.ss-tool,.ss-section{color:var(--text)}\n.ss-header a,.ss-footer a{color:var(--link-on-field)}\n.hint-line,.meta-line{color:var(--muted)}\n.on-field-meta{color:var(--muted-on-field)}\n::selection{background:var(--accent);color:var(--on-accent)}\n.total-mark{position:relative;isolation:isolate}\n.total-mark::after{content:\"\";position:absolute;left:-0.15em;right:-0.1em;bottom:0.12em;height:0.42em;background:var(--accent);transform:skewX(-8deg) rotate(-0.6deg);z-index:-1;border-radius:2px;transform-origin:left center;animation:mark-in 400ms cubic-bezier(0.3,0,0.2,1)}\n@keyframes mark-in{from{transform:scaleX(0) skewX(-8deg)}to{transform:scaleX(1) skewX(-8deg)}}\n@keyframes rise-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}\n.result-line{animation:rise-in 300ms ease-out both}\n@media (prefers-reduced-motion: reduce){.total-mark::after,.result-line{animation:none}}",
+  "qualityData": {
+    "cloudUploads": false,
+    "retentionDays": 0,
+    "donation": false
+  },
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "hubspot-cost-calculator"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;700&display=swap"
+  ],
+  "ogImage": "/images/quote-desk.png",
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Calculator",
+      "links": [
+        {
+          "label": "HubSpot Pricing Calculator",
+          "href": "/"
+        }
+      ]
+    },
+    {
+      "title": "Site",
+      "links": [
+        {
+          "label": "About",
+          "href": "/about/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookie Policy",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "An independent site run by its owner, not affiliated with HubSpot. Results are estimates from published list prices, not quotes; some outbound links pay a commission at no cost to you."
+}

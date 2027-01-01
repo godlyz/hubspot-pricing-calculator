@@ -1,0 +1,79 @@
+{
+  "title": "Cookie Policy | HubSpot Pricing Calculator",
+  "description": "How HubSpot Pricing Calculator uses cookies: the calculator itself needs no account or tracking cookie, and this page lists any that the site's hosting sets and how to control them.",
+  "h1": "Cookie Policy",
+  "heroText": "HubSpot Pricing Calculator has no accounts and no advertising, so the calculator itself does not need a cookie to work out a HubSpot cost. This page lists the cookies the site can set and how to control them.",
+  "ctas": [
+    {
+      "label": "Go to the calculator",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cookies-the-site-sets",
+      "title": "Cookies the site sets",
+      "body": "The calculator runs on the page you opened and keeps no history of your calculations between visits.",
+      "table": {
+        "caption": "Cookies on this site",
+        "columns": [
+          "Cookie",
+          "Purpose",
+          "Set by",
+          "Duration"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "None required by the calculator",
+              "Works out seat, contact tier and onboarding costs without a stored identifier",
+              "This site",
+              "Not applicable"
+            ]
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "when-cookies-may-appear",
+      "title": "When cookies may appear",
+      "body": "Some features the site adds later can store a small file in your browser.",
+      "items": [
+        {
+          "title": "Your choice on this notice",
+          "body": "If the site asks whether it may use optional cookies, your answer is remembered so you are not asked again on every page."
+        },
+        {
+          "title": "Embeds and outside services",
+          "body": "A video or content embedded from another company can set its own cookies when you play it. Those are governed by that company's policy."
+        }
+      ]
+    },
+    {
+      "id": "controlling-cookies",
+      "title": "Controlling cookies",
+      "body": "Your browser can block or delete cookies for this site or all sites in its privacy settings. Blocking them does not stop the calculator from working."
+    },
+    {
+      "id": "more-information",
+      "title": "More information",
+      "body": "What the site stores when you [send a message](/contact/) is explained in the [privacy policy](/privacy/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Cookie Policy",
+    "author": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "mainEntityOfPage": "https://site.example/cookies/"
+  }
+}
