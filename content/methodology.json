@@ -1,0 +1,112 @@
+{
+  "title": "How This Calculator Reads HubSpot Prices | Methodology",
+  "description": "How HubSpot Pricing Calculator works out each cost: published sources, check dates, what is estimated and what is excluded. Independent site, not affiliated with HubSpot.",
+  "h1": "How This Calculator Reads HubSpot Prices",
+  "heroText": "Every total this calculator shows is built from HubSpot's published list prices, applied to the seats, contacts and credits you enter. The hubspot pricing calculator methodology on this page explains where each figure comes from, when it was last checked and where an estimate ends.",
+  "ctas": [
+    {
+      "label": "Estimate my HubSpot cost",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "where-prices-come-from",
+      "title": "Where the prices come from",
+      "body": "The hubspot pricing calculator methodology starts from HubSpot's own published price lists, read directly instead of copied from a third-party comparison. [Sales Hub seat prices](https://www.hubspot.com/pricing/sales/) and [current plan prices](https://www.hubspot.com/pricing/) feed the seat lines, and the [seats-and-credits supplement](https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement/) covers allowances and overage. When a figure here differs from what an official page shows, correcting that figure comes before anything else.",
+      "items": [
+        {
+          "title": "Seat prices",
+          "body": "Per-seat monthly and annual prices for Starter, Professional and Enterprise, with the seat minimums each tier publishes. The hubspot pricing calculator methodology takes these one tier at a time, straight from the row each plan publishes on the official page."
+        },
+        {
+          "title": "Contact tiers",
+          "body": "Marketing contact tiers and the contact allowance included with each one. The hubspot pricing calculator methodology reads that allowance from the same official price list as the seat rows."
+        },
+        {
+          "title": "Credits",
+          "body": "Monthly credits included per seat and the pay-as-you-go rate above the allowance. The hubspot pricing calculator methodology reads these from the supplement rather than from a reseller's summary."
+        },
+        {
+          "title": "Onboarding",
+          "body": "One-time mandatory onboarding fees, shown as their own line, never folded into the recurring cost."
+        }
+      ]
+    },
+    {
+      "id": "how-a-result-is-built",
+      "title": "How a result is built",
+      "body": "Arithmetic is deliberately plain so any total can be redone by hand. The hubspot pricing calculator methodology multiplies a hub's per-seat list price by your seat count and your billing period, then adds contact tiers, credit overage and onboarding as separate lines. Six seats on Sales Hub Professional at the $90 annual rate, for example, come to 6 × $90 × 12 = $6,480 before anything else is added.",
+      "items": [
+        {
+          "title": "Subscription",
+          "body": "Seats × list price × months, per hub, shown as the recurring line."
+        },
+        {
+          "title": "Contacts and credits",
+          "body": "A contact tier or credit overage is added only when your own numbers pass the included allowance. That is the point where the hubspot pricing calculator methodology stops reading published figures and starts doing arithmetic on them."
+        },
+        {
+          "title": "One-time fees",
+          "body": "The hubspot pricing calculator methodology keeps one-time fees apart from the monthly line, so a first-year total and a running-year total stay distinct."
+        }
+      ]
+    },
+    {
+      "id": "what-is-an-estimate",
+      "title": "Where an estimate ends",
+      "body": "A result stops where HubSpot's public prices stop. The hubspot pricing calculator methodology excludes negotiated discounts, promotional pricing, taxes and currency conversion, because none of them is published and inventing them would make a total look more exact than it is. To judge a real quote, type the quoted price into the calculator and compare it against the list-price total line by line.",
+      "items": [
+        {
+          "title": "No discounts",
+          "body": "A discount agreed with a HubSpot rep never appears in a list-price result, and the hubspot pricing calculator methodology will not estimate one for you."
+        },
+        {
+          "title": "No taxes or conversion",
+          "body": "Figures are shown in the currency of the source page, without tax and without exchange-rate conversion."
+        }
+      ]
+    },
+    {
+      "id": "when-prices-are-checked",
+      "title": "When prices are checked",
+      "body": "Published prices were checked against HubSpot's official pages on 2026-12-29. Under the hubspot pricing calculator methodology, a figure that changes is corrected within seven days of the change being noticed, and a tier that cannot be read from an official page is shown with no number rather than a guess. Where the site shows a checked date beside a figure, that date is the day its source page was last read.",
+      "items": [
+        {
+          "title": "Report a wrong figure",
+          "body": "If a total disagrees with what HubSpot's page shows today, the contact page takes the numbers so the source can be re-read and the line corrected."
+        }
+      ]
+    },
+    {
+      "id": "known-limits",
+      "title": "Known limits",
+      "body": "Two limits are worth knowing before you plan around a result. The hubspot pricing calculator methodology reads list prices, so it cannot see enterprise discounts or bundle credits agreed outside the published pages, and it quotes in one currency at a time without converting. Plans and tiers also change, which is why every figure carries a check date and a link back to its source."
+    },
+    {
+      "id": "independence-and-sources",
+      "title": "Independence and sources",
+      "body": "The site is independent, not affiliated with HubSpot, and no figure on it comes from a private HubSpot statement. HubSpot, Sales Hub, Marketing Hub and Service Hub are trademarks of HubSpot, Inc., which has not reviewed or endorsed this calculator. If a figure here looks wrong, [tell the site what you found](/contact/) and the hubspot pricing calculator methodology will be re-run against the official page before the correction goes in."
+    },
+    {
+      "id": "start-a-calculation",
+      "title": "Start a calculation",
+      "body": "The calculator is on the home page, free and without sign-in. Running one estimate is the fastest way to see the hubspot pricing calculator methodology in practice."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How This Calculator Reads HubSpot Prices",
+    "author": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "mainEntityOfPage": "https://site.example/methodology/"
+  }
+}
