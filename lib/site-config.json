@@ -73,6 +73,33 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/methodology/",
+      "contentKey": "methodology",
+      "title": "How This Calculator Reads HubSpot Prices | Methodology",
+      "description": "How HubSpot Pricing Calculator works out each cost: published sources, check dates, what is estimated and what is excluded. Independent site, not affiliated with HubSpot.",
+      "index": true,
+      "canonical": "/methodology/",
+      "navLabel": "Methodology",
+      "role": "methodology",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/methodology/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:methodology",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Us | HubSpot Pricing Calculator",
@@ -1357,6 +1384,10 @@
         {
           "label": "About",
           "href": "/about/"
+        },
+        {
+          "label": "Methodology",
+          "href": "/methodology/"
         },
         {
           "label": "Contact",
