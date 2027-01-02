@@ -1,0 +1,140 @@
+{
+  "title": "HubSpot Pricing Changes 2026: Seat Prices, Credits & Renewals",
+  "description": "The HubSpot pricing changes 2026 explained with sources: seat prices from about $20 per seat per month (promos to $7-10) on Starter to $150-180+ on Enterprise, EMEA seats-and-credits from 2026-10-01, and migration at renewal with no increase.",
+  "h1": "HubSpot Pricing Changes 2026",
+  "heroText": "This guide walks through the HubSpot pricing changes 2026 one tier at a time: the seat-based model that arrived with the March 2024 price list and whose first cohorts are now expiring, the Starter, Professional and Enterprise per-seat prices in dollars per seat per month, the seats-and-credits model new EMEA customers get from 2026-10-01, and what happens to your price at renewal. Every figure carries a source and a check date, and every section ends with a link to the calculator so you can price your own seats.",
+  "ctas": [
+    {
+      "label": "Price my HubSpot seats",
+      "href": "/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-changed-2026",
+      "title": "What the HubSpot pricing changes 2026 actually are",
+      "body": "Two changes matter. First, per-seat pricing: since the March 2024 price list, HubSpot sells seats instead of all-inclusive hub bundles, and the first customers who signed on those March 2024 terms are now reaching the end of their original price protection. Second, seats and credits: from 2026-10-01, net-new customers in EMEA buy one edition per account, and email sends and workflow actions draw down a monthly credit pool instead of contacts being billed separately ([the Flexible Seats and Credits Pricing Supplement](https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement/), read 2026-12-29). Existing accounts meet the new lists only at renewal, and third-party guides (getpricepulse.com's HubSpot price increase 2026 roundup, resonatehq.com's HubSpot pricing page) report that the migration itself adds no increase to the renewal price. The dollar figures below are per seat per month unless a row says otherwise. To see the change in your own budget, price your seats on the [HubSpot pricing calculator](/)."
+    },
+    {
+      "id": "march-2024-seat-model",
+      "title": "The seat model and the March 2024 cohorts expiring",
+      "body": "When HubSpot moved to seat-based pricing in March 2024, customers who bought then locked in the prices of that first seat-based list. As those contracts come up for renewal through 2026, the seat model itself stays — what can change is which price list applies at renewal and how credits and records are bundled. [Sellestial.com's seats-and-credits explainer](https://www.sellestial.com/blog/hubspot-seats-and-credits-pricing) describes the same model. What HubSpot does not publish is a per-account renewal figure: your own renewal price is unknown until you are quoted, and this page will not guess it. Once you have a quote, check it line by line in the [calculator](/)."
+    },
+    {
+      "id": "published-seat-prices",
+      "title": "Seat prices as published, in dollars per seat per month",
+      "body": "The table below is the primary source for this guide: the US Sales Hub rows on [hubspot.com/pricing/sales](https://www.hubspot.com/pricing/sales), read on 2026-12-29. Starter's annual figure is the promotional price the pricing page displays, and Marketing Hub Starter shows the same $20 monthly and $7 promotional annual pattern on [hubspot.com/pricing](https://www.hubspot.com/pricing/). Run any row of the table against your own seat count in the [calculator](/).",
+      "table": {
+        "caption": "US Sales Hub list prices, read on hubspot.com on 2026-12-29",
+        "columns": [
+          "Tier",
+          "Monthly billing",
+          "Annual commitment",
+          "Units"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Starter",
+              "$20",
+              "$7 (promotional)",
+              "USD per seat per month"
+            ],
+            "status": "working",
+            "recordKey": "us-sales-starter",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/pricing/sales"
+          },
+          {
+            "cells": [
+              "Professional",
+              "$100",
+              "$90",
+              "USD per seat per month"
+            ],
+            "status": "working",
+            "recordKey": "us-sales-professional",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/pricing/sales"
+          },
+          {
+            "cells": [
+              "Enterprise",
+              "Not offered",
+              "$150",
+              "USD per seat per month"
+            ],
+            "status": "working",
+            "recordKey": "us-sales-enterprise",
+            "observedAt": "2026-12-29",
+            "sourceUrl": "https://www.hubspot.com/pricing/sales"
+          }
+        ],
+        "lastCheckedAt": "2026-12-29"
+      }
+    },
+    {
+      "id": "starter-prices",
+      "title": "Starter: about $20 per seat per month, promotions down to $7-10",
+      "body": "HubSpot's own pricing pages list Starter at about $20 per seat per month billed monthly, with promotional annual rates around $7 to $10 per seat per month — the US Sales Hub page showed $7 per seat per month on annual commitment when read on 2026-12-29 ([hubspot.com/pricing/sales](https://www.hubspot.com/pricing/sales)). Third-party roundups such as [getpricepulse.com's 2026 price-increase guide](https://www.getpricepulse.com/blog/hubspot-price-increase-2026.html) and [enrichlabs.ai's HubSpot pricing overview](https://www.enrichlabs.ai/blog/hubspot-pricing) report the same $7-10 promotional band, and the European pages show an equivalent limited-time offer (€7 or £7 per seat per month annual, against a €20 list price). Promotional prices are limited-time, so the number that counts is the one on the page the day you buy. Starter also caps at 10 paid seats, a cap the [calculator](/) applies for you when you type a larger team."
+    },
+    {
+      "id": "professional-prices",
+      "title": "Professional: about $100 per seat per month",
+      "body": "Professional seats cost about $100 per seat per month billed monthly, dropping to $90 per seat per month on annual commitment on the US Sales Hub list, read on hubspot.com on 2026-12-29 ([hubspot.com/pricing/sales](https://www.hubspot.com/pricing/sales)). On the seats-and-credits list, European Professional GTM Seats are priced at €100 monthly or €90 on annual commitment, with the UK at £90 and £81 ([the supplement](https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement/), read 2026-12-29). Professional also carries a mandatory one-time onboarding fee — $1,500 on US Sales Hub, quoted per account in EMEA. An independently checked example: six Sales Hub Professional seats on annual commitment cost 6 × $90 × 12 = $6,480 before onboarding; add the $1,500 fee and the first year is $7,980. Price your own seat count in the [calculator](/)."
+    },
+    {
+      "id": "enterprise-prices",
+      "title": "Enterprise: $150 to $180+ per seat per month",
+      "body": "Enterprise is sold on annual commitment only. The official US Sales Hub page lists it at $150 per seat per month, read on 2026-12-29 ([hubspot.com/pricing/sales](https://www.hubspot.com/pricing/sales)), and the European seats-and-credits list prices an Enterprise GTM Seat at €175 per seat per month on annual commitment ([the supplement](https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement/)). The wider figures up to $180+ per seat per month come from third-party reporting — [resonatehq.com's HubSpot pricing page](https://www.resonatehq.com/hubspot-pricing) and [enrichlabs.ai](https://www.enrichlabs.ai/blog/hubspot-pricing) — and reflect other hubs and add-ons, so treat the top of the range as reported rather than published. Enterprise onboarding is mandatory and one-time ($3,500 on US Sales Hub). Estimate your Enterprise total in the [calculator](/)."
+    },
+    {
+      "id": "emea-seats-and-credits",
+      "title": "Seats and credits for new EMEA customers from 2026-10-01",
+      "body": "From 2026-10-01, net-new customers in EMEA buy one edition for the whole account instead of per-hub subscriptions: a Starter, Professional or Enterprise edition priced per seat per month (Starter from a limited-time €7 or £7 annual, Professional €100 or £90 monthly, Enterprise GTM €175 annual), with a monthly credit pool for email sends and workflow actions and a record allowance instead of billed marketing contacts. Sources: [the Flexible Seats and Credits Pricing Supplement](https://www.hubspot.com/flexible-seats-and-credits-pricing-supplement/), read 2026-12-29, and [sellestial.com's explainer](https://www.sellestial.com/blog/hubspot-seats-and-credits-pricing). Accounts that bought before 2026-10-01 keep per-hub pricing until their own renewal. The calculator carries both lists — price the old model and the new one side by side in the [calculator](/)."
+    },
+    {
+      "id": "renewal-migration",
+      "title": "Migration at renewal, with no increase",
+      "body": "HubSpot's stated position, as summarized in [getpricepulse.com's 2026 guide](https://www.getpricepulse.com/blog/hubspot-price-increase-2026.html) and [resonatehq.com's HubSpot pricing page](https://www.resonatehq.com/hubspot-pricing), is that existing customers move to the new lists at their renewal date and the migration does not raise the price by itself. What that means in dollars per seat per month for a specific account is unknown until the renewal quote arrives, because the credit and record allowances rebalance the bill in ways HubSpot does not publish per account. When your quote does arrive, [the methodology](/methodology/) explains how to read it against list prices, and the [calculator](/) totals it line by line."
+    },
+    {
+      "id": "estimate-your-total",
+      "title": "Estimate your own 2026 HubSpot cost",
+      "body": "Every figure on this page is a published list price with a check date, read the same way the site's [methodology](/methodology/) describes. Type your seats, edition and billing period into the free [HubSpot pricing calculator](/) and you get a monthly figure, an annual figure and a first-year total you can copy into a budget — the same seats × list price arithmetic the March 2024 seat model and the 2026 seats-and-credits list are both priced with."
+    }
+  ],
+  "faq": [
+    {
+      "question": "What do the HubSpot pricing changes 2026 cover?",
+      "answer": "Per-seat pricing introduced with the March 2024 price list, whose first cohorts reach the end of their original price protection through 2026, and the seats-and-credits model that applies to net-new EMEA customers from 2026-10-01. Migration happens at renewal and, per HubSpot's stated position reported by getpricepulse.com and resonatehq.com, adds no increase by itself."
+    },
+    {
+      "question": "How much is a HubSpot seat in 2026?",
+      "answer": "In US dollars per seat per month: Starter about $20 monthly or a promotional $7-10 on annual commitment, Professional about $100 monthly or $90 annual, and Enterprise $150 annual on Sales Hub, with third-party guides reporting up to $180+ depending on hub and add-ons. All of it was read or cross-checked against hubspot.com pricing pages on 2026-12-29."
+    },
+    {
+      "question": "Will my HubSpot price go up when I migrate at renewal?",
+      "answer": "HubSpot's stated position is that the migration itself brings no increase. What your renewal costs per seat per month is unknown until you are quoted, because credit and record allowances rebalance the bill in ways HubSpot does not publish per account. Check the quote against list prices in the calculator."
+    },
+    {
+      "question": "Where do the numbers on this page come from?",
+      "answer": "Official HubSpot pages first: hubspot.com/pricing, the Sales Hub pricing page and the Flexible Seats and Credits Pricing Supplement, all read on 2026-12-29. Where a range is wider than the official pages show, the wider end is third-party reporting from getpricepulse.com, sellestial.com, enrichlabs.ai or resonatehq.com, and it is labelled as such."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "HubSpot Pricing Changes 2026",
+    "author": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "HubSpot Pricing Calculator"
+    },
+    "mainEntityOfPage": "https://site.example/hubspot-pricing-changes/"
+  }
+}
