@@ -100,6 +100,33 @@
       "lastModified": "2026-12-29"
     },
     {
+      "path": "/hubspot-pricing-changes/",
+      "contentKey": "hubspot-pricing-changes",
+      "title": "HubSpot Pricing Changes 2026: Seat Prices, Credits & Renewals",
+      "description": "The HubSpot pricing changes 2026 explained with sources: seat prices from about $20 per seat per month (promos to $7-10) on Starter to $150-180+ on Enterprise, EMEA seats-and-credits from 2026-10-01, and migration at renewal with no increase.",
+      "index": true,
+      "canonical": "/hubspot-pricing-changes/",
+      "navLabel": "Pricing changes",
+      "role": "guide",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/hubspot-pricing-changes/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:hubspot-pricing-changes",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-29"
+    },
+    {
       "path": "/contact/",
       "contentKey": "contact",
       "title": "Contact Us | HubSpot Pricing Calculator",
