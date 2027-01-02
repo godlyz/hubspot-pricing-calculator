@@ -93,6 +93,11 @@
       "id": "start-a-calculation",
       "title": "Start a calculation",
       "body": "The calculator is on the home page, free and without sign-in. Running one estimate is the fastest way to see the hubspot pricing calculator methodology in practice."
+    },
+    {
+      "id": "related-guide",
+      "title": "Related guide",
+      "body": "For what moved and when, [the HubSpot 2026 pricing changes guide](/hubspot-pricing-changes/) sets out the seat-based pricing changes this methodology reads prices against, with sources and check dates for each figure."
     }
   ],
   "schema": {
