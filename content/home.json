@@ -497,6 +497,11 @@
       "id": "closing",
       "title": "Get your HubSpot total",
       "body": "Type your seats and copy the breakdown into your budget."
+    },
+    {
+      "id": "related-guide",
+      "title": "Related guide",
+      "body": "For the backstory behind these numbers, [the HubSpot 2026 pricing changes guide](/hubspot-pricing-changes/) explains the seat-based model, the March 2024 cohorts now reaching renewal, and the seats-and-credits switch for new European customers — then hands each figure back to the calculator above so you can price your own team."
     }
   ],
   "faq": [
